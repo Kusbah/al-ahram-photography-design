@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 510">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EEEAE1"/></radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A4844"/><stop offset=".5" stop-color="#2A2926"/><stop offset="1" stop-color="#151413"/></linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A5853"/><stop offset="1" stop-color="#1E1D1B"/></linearGradient>
+    <radialGradient id="lens" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#FFF6DC"/><stop offset="1" stop-color="#E8C77A"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="510" fill="url(#bg)"/>
+  <ellipse cx="300" cy="470" rx="190" ry="16" fill="#000" opacity=".08"/>
+  <!-- stand -->
+  <rect x="292" y="330" width="16" height="140" rx="6" fill="#2A2926"/>
+  <path d="M300 460 L220 478 M300 460 L380 478 M300 460 L300 482" stroke="#2A2926" stroke-width="10" stroke-linecap="round"/>
+  <!-- yoke -->
+  <path d="M190 210 Q190 330 300 330 Q410 330 410 210" fill="none" stroke="#3A3935" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="190" cy="210" r="16" fill="#1E1D1B"/><circle cx="410" cy="210" r="16" fill="#1E1D1B"/>
+  <!-- body (side) -->
+  <rect x="215" y="120" width="250" height="180" rx="34" fill="url(#body)"/>
+  <g stroke="#55534E" stroke-width="5" stroke-linecap="round">
+    <line x1="400" y1="140" x2="400" y2="280"/><line x1="418" y1="140" x2="418" y2="280"/><line x1="436" y1="146" x2="436" y2="274"/><line x1="382" y1="140" x2="382" y2="280"/>
+  </g>
+  <rect x="300" y="150" width="62" height="34" rx="8" fill="#0E0D0C"/>
+  <text x="331" y="173" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#E8C77A" text-anchor="middle">5600K</text>
+  <circle cx="318" cy="225" r="9" fill="#E8C77A"/><circle cx="346" cy="225" r="9" fill="#4A4844"/>
+  <!-- bowens mount + lens -->
+  <circle cx="200" cy="210" r="112" fill="url(#glow)"/>
+  <ellipse cx="200" cy="210" rx="62" ry="98" fill="url(#ring)"/>
+  <ellipse cx="200" cy="210" rx="44" ry="74" fill="url(#lens)"/>
+  <ellipse cx="190" cy="186" rx="12" ry="22" fill="#fff" opacity=".8"/>
+  <text x="300" y="112" font-family="Inter, sans-serif" font-size="15" font-weight="800" letter-spacing="3" fill="#93722A" text-anchor="middle">LED · 60W</text>
+</svg>
