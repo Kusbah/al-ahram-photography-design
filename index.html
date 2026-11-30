@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>معاينة تصميم متجر الأهرام لمستلزمات التصوير والموبايل</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0e0e0e;
+      --surface: #18181b;
+      --surface-hover: #242429;
+      --gold: #d4af37;
+      --gold-bright: #f2ca50;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --border: rgba(212, 175, 55, 0.22);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Tajawal', 'Plus Jakarta Sans', sans-serif;
+      overflow: hidden;
+    }
+    .app {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 18px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      z-index: 10;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      background: #141414;
+      color: var(--gold-bright);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--gold-bright);
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .tab {
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: #141414;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab:hover {
+      border-color: rgba(212, 175, 55, 0.5);
+      background: var(--surface-hover);
+    }
+    .tab.active {
+      background: var(--gold);
+      color: #141414;
+      border-color: var(--gold);
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .open-btn {
+      text-decoration: none;
+      color: var(--gold-bright);
+      border: 1px solid var(--border);
+      background: rgba(212, 175, 55, 0.08);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+    .open-btn:hover {
+      background: rgba(212, 175, 55, 0.18);
+    }
+    .stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #1d1b16 0%, #0e0e0e 60%);
+      overflow: hidden;
+      padding: 0;
+    }
+    .stage.mobile-mode {
+      padding: 18px;
+    }
+    .frame-wrap {
+      width: 100%;
+      height: 100%;
+      transition: all 0.25s ease;
+      background: #131313;
+    }
+    .stage.mobile-mode .frame-wrap {
+      width: 396px;
+      max-width: 100%;
+      height: 100%;
+      max-height: 844px;
+      border-radius: 34px;
+      border: 6px solid #27272a;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(212, 175, 55, 0.28);
+      overflow: hidden;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+      background: #131313;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="badge">أ</div>
+        <div>
+          <div class="brand-title">الأهرام لمستلزمات التصوير والموبايل</div>
+          <div class="brand-sub">معاينة تصميم المتجر الإلكتروني · Al Ahram Photography UI</div>
+        </div>
+      </div>
+
+      <nav class="tabs" aria-label="شاشات التصميم">
+        <button class="tab active" data-src="designs/homepage.html" data-mobile="false">الصفحة الرئيسية</button>
+        <button class="tab" data-src="designs/catalog.html" data-mobile="false">كتالوج المنتجات</button>
+        <button class="tab" data-src="designs/product-detail.html" data-mobile="false">تفاصيل المنتج (DJI Mic 3)</button>
+        <button class="tab" data-src="designs/mobile-home.html" data-mobile="true">نسخة الموبايل</button>
+      </nav>
+
+      <div class="actions">
+        <a id="openFull" class="open-btn" href="designs/homepage.html" target="_blank" rel="noopener">فتح الشاشة بملء الشاشة ↗</a>
+      </div>
+    </header>
+
+    <main id="stage" class="stage">
+      <div class="frame-wrap">
+        <iframe id="previewFrame" src="designs/homepage.html" title="معاينة تصميم متجر الأهرام"></iframe>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const frame = document.getElementById('previewFrame');
+    const stage = document.getElementById('stage');
+    const openFull = document.getElementById('openFull');
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        const src = tab.dataset.src;
+        const isMobile = tab.dataset.mobile === 'true';
+        frame.src = src;
+        openFull.href = src;
+        stage.classList.toggle('mobile-mode', isMobile);
+      });
+    });
+  </script>
+</body>
+</html>
