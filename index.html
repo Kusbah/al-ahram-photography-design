@@ -3,27 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>معاينة تصميم متجر الأهرام لمستلزمات التصوير والموبايل</title>
+  <title>الأهرام لمستلزمات التصوير والموبايل — معاينة التصميم الحديث</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0e0e0e;
-      --surface: #18181b;
-      --surface-hover: #242429;
-      --gold: #d4af37;
-      --gold-bright: #f2ca50;
-      --text: #f4f4f5;
-      --muted: #a1a1aa;
-      --border: rgba(212, 175, 55, 0.22);
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --slate: #0f172a;
+      --muted: #64748b;
+      --cobalt: #2563eb;
+      --cobalt-soft: #eff6ff;
+      --border: #e2e8f0;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
       height: 100%;
       background: var(--bg);
-      color: var(--text);
-      font-family: 'Tajawal', 'Plus Jakarta Sans', sans-serif;
+      color: var(--slate);
+      font-family: 'Tajawal', 'Inter', sans-serif;
       overflow: hidden;
     }
     .app {
@@ -36,8 +35,9 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 10px 18px;
-      background: var(--surface);
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
       flex-wrap: wrap;
       z-index: 10;
@@ -47,22 +47,22 @@
       align-items: center;
       gap: 10px;
     }
-    .badge {
+    .mark {
       width: 34px;
       height: 34px;
-      border-radius: 50%;
-      border: 1.5px solid var(--gold);
-      background: #141414;
-      color: var(--gold-bright);
+      border-radius: 10px;
+      background: var(--slate);
+      color: #ffffff;
       display: grid;
       place-items: center;
       font-weight: 800;
-      font-size: 14px;
+      font-size: 15px;
+      letter-spacing: -0.02em;
     }
     .brand-title {
       font-size: 15px;
       font-weight: 800;
-      color: var(--gold-bright);
+      color: var(--slate);
       line-height: 1.2;
     }
     .brand-sub {
@@ -72,29 +72,31 @@
     .tabs {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
+      background: #f1f5f9;
+      padding: 4px;
+      border-radius: 12px;
       flex-wrap: wrap;
     }
     .tab {
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      background: #141414;
-      color: var(--text);
+      border: none;
+      background: transparent;
+      color: var(--muted);
       font-family: inherit;
       font-size: 13px;
       font-weight: 700;
       padding: 7px 14px;
-      border-radius: 8px;
+      border-radius: 9px;
       cursor: pointer;
       transition: all 0.15s ease;
     }
     .tab:hover {
-      border-color: rgba(212, 175, 55, 0.5);
-      background: var(--surface-hover);
+      color: var(--slate);
     }
     .tab.active {
-      background: var(--gold);
-      color: #141414;
-      border-color: var(--gold);
+      background: var(--surface);
+      color: var(--slate);
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
     }
     .actions {
       display: flex;
@@ -103,44 +105,44 @@
     }
     .open-btn {
       text-decoration: none;
-      color: var(--gold-bright);
-      border: 1px solid var(--border);
-      background: rgba(212, 175, 55, 0.08);
-      padding: 7px 12px;
-      border-radius: 8px;
+      color: var(--cobalt);
+      background: var(--cobalt-soft);
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      padding: 7px 13px;
+      border-radius: 9px;
       font-size: 12px;
       font-weight: 700;
       transition: all 0.15s ease;
     }
     .open-btn:hover {
-      background: rgba(212, 175, 55, 0.18);
+      background: #dbeafe;
     }
     .stage {
       flex: 1;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: radial-gradient(circle at top, #1d1b16 0%, #0e0e0e 60%);
+      background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
       overflow: hidden;
       padding: 0;
     }
     .stage.mobile-mode {
-      padding: 18px;
+      padding: 20px;
     }
     .frame-wrap {
       width: 100%;
       height: 100%;
       transition: all 0.25s ease;
-      background: #131313;
+      background: #ffffff;
     }
     .stage.mobile-mode .frame-wrap {
       width: 396px;
       max-width: 100%;
       height: 100%;
       max-height: 844px;
-      border-radius: 34px;
-      border: 6px solid #27272a;
-      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(212, 175, 55, 0.28);
+      border-radius: 36px;
+      border: 8px solid #0f172a;
+      box-shadow: 0 28px 70px rgba(15, 23, 42, 0.22);
       overflow: hidden;
     }
     iframe {
@@ -148,7 +150,7 @@
       height: 100%;
       border: none;
       display: block;
-      background: #131313;
+      background: #ffffff;
     }
   </style>
 </head>
@@ -156,10 +158,10 @@
   <div class="app">
     <header class="topbar">
       <div class="brand">
-        <div class="badge">أ</div>
+        <div class="mark">أ</div>
         <div>
           <div class="brand-title">الأهرام لمستلزمات التصوير والموبايل</div>
-          <div class="brand-sub">معاينة تصميم المتجر الإلكتروني · Al Ahram Photography UI</div>
+          <div class="brand-sub">Al Ahram Photography · Modern Pro Store Preview</div>
         </div>
       </div>
 
@@ -171,7 +173,7 @@
       </nav>
 
       <div class="actions">
-        <a id="openFull" class="open-btn" href="designs/homepage.html" target="_blank" rel="noopener">فتح الشاشة بملء الشاشة ↗</a>
+        <a id="openFull" class="open-btn" href="designs/homepage.html" target="_blank" rel="noopener">فتح بملء الشاشة ↗</a>
       </div>
     </header>
 

@@ -1,878 +1,448 @@
 <!DOCTYPE html>
 
-<html class="dark" dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary": "#3c2f00", "surface-dim": "#131313", "secondary-container": "#47464d", "on-surface": "#e5e2e1", "surface": "#131313", "error": "#ffb4ab", "primary-container": "#d4af37", "surface-bright": "#393939", "secondary-fixed": "#e4e1ea", "secondary": "#c8c5cd", "surface-container-lowest": "#0e0e0e", "background": "#131313", "inverse-primary": "#735c00", "error-container": "#93000a", "surface-container-high": "#2a2a2a", "on-secondary-container": "#b6b4bc", "inverse-on-surface": "#313030", "on-tertiary": "#68000e", "tertiary-container": "#ff9591", "on-tertiary-container": "#8f0017", "outline-variant": "#4d4635", "on-background": "#e5e2e1", "on-error-container": "#ffdad6", "surface-tint": "#e9c349", "on-tertiary-fixed": "#410005", "inverse-surface": "#e5e2e1", "surface-container-highest": "#353534", "on-secondary-fixed": "#1b1b21", "on-secondary": "#303036", "on-surface-variant": "#d0c5af", "secondary-fixed-dim": "#c8c5cd", "primary": "#f2ca50", "surface-container-low": "#1c1b1b", "primary-fixed": "#ffe088", "primary-fixed-dim": "#e9c349", "surface-variant": "#353534", "surface-container": "#201f1f", "tertiary-fixed": "#ffdad7", "on-error": "#690005", "on-primary-fixed": "#241a00", "tertiary-fixed-dim": "#ffb3af", "on-primary-fixed-variant": "#574500", "outline": "#99907c", "on-secondary-fixed-variant": "#47464d", "on-primary-container": "#554300", "tertiary": "#ffbeba", "on-tertiary-fixed-variant": "#930018" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "2.5rem", "space-md": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "gutter": "1.5rem", "space-xs": "0.25rem", "margin": "2rem", "gutter-mobile": "1rem", "margin-mobile": "1rem" }, "fontFamily": { "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"] }, "fontSize": { "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-xl": ["48px", { "lineHeight": "58px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "800" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }] } } } }</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="bg-surface-container-lowest text-on-surface-variant"><div class="max-w-7xl mx-auto px-gutter h-10 flex items-center justify-between font-label-sm text-label-sm"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/970568234539"><span class="material-symbols-outlined text-[16px] text-primary">call</span><span>واتساب: 0568234539</span></a><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-outline">storefront</span><span>معرض الخليل - واد الهرية</span></div><div class="hidden lg:flex items-center gap-space-xs bg-surface-container-high px-space-sm py-0.5 rounded"><span class="material-symbols-outlined text-[15px] text-primary">local_shipping</span><span class="text-on-surface">توصيل سريع لكافة مناطق الضفة الغربية والقدس الشريف</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary-container">payments</span><span class="font-label-sm text-label-sm text-on-surface">شيكل (ILS ₪)</span></div><div class="h-3 w-px bg-surface-container-highest"></div><button class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[16px]">language</span><span>العربية</span></button></div></div></div><div class="bg-surface-container-low"><div class="max-w-7xl mx-auto px-gutter h-20 flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md shrink-0"><div class="w-11 h-11 rounded-lg bg-surface-container-highest flex items-center justify-center shadow-[0_2px_12px_rgba(0,0,0,0.5)]"><span class="material-symbols-outlined text-primary text-[28px]">photo_camera</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">الأهرام</span><span class="font-label-sm text-label-sm text-on-surface-variant -mt-1">لمستلزمات التصوير والموبايل</span></div></div><div class="flex-1 max-w-2xl"><div class="flex items-center rounded-xl bg-surface-container-high p-1 shadow-inner"><select class="bg-surface-container-highest text-on-surface font-label-md text-label-md rounded-lg px-space-sm py-2 outline-none cursor-pointer"><option>كافة الأقسام</option><option>الكاميرات</option><option>العدسات</option><option>الصوتيات</option><option>الإضاءة</option><option>المثبتات</option><option>الموبايل</option></select><div class="flex-1 flex items-center px-space-sm gap-space-xs"><span class="material-symbols-outlined text-outline text-[20px]">search</span><input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline outline-none" placeholder="ابحث عن كاميرا، مايك لاسلكي، عدسة سينمائية، مثبت..." type="text"/></div><button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-2 rounded-lg flex items-center justify-center transition-colors shadow-[0_2px_10px_rgba(212,175,55,0.25)]"><span class="material-symbols-outlined text-[18px]">arrow_back</span></button></div></div><div class="flex items-center gap-space-md shrink-0"><a class="hidden xl:flex items-center gap-space-xs bg-surface-container-highest hover:bg-surface-bright text-primary font-label-md text-label-md px-space-md py-2 rounded-lg transition-colors" href="https://wa.me/970568234539"><span class="material-symbols-outlined text-[18px]">support_agent</span><span>استشارة خبير</span></a><a class="relative p-2 text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[24px]">favorite</span><span class="absolute top-0 right-0 w-4 h-4 rounded-full bg-surface-container-highest text-primary font-label-sm text-[10px] flex items-center justify-center font-bold">2</span></a><a class="flex items-center gap-space-sm bg-surface-container-highest hover:bg-surface-bright px-space-md py-2 rounded-xl transition-colors" data-path="cart" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-primary text-[22px]">shopping_bag</span><span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-[10px] flex items-center justify-center font-bold">3</span></div><div class="flex flex-col text-right"><span class="font-label-sm text-[11px] text-on-surface-variant">السلة</span><span class="font-label-md text-label-md text-primary font-bold">8,900 ₪</span></div></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div><div class="bg-surface-container-lowest"><div class="max-w-7xl mx-auto px-gutter"><nav class="flex items-center gap-space-xs py-1.5 overflow-x-auto" data-active-classes="text-primary font-bold bg-surface-container-high rounded-lg"><a class="px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors shrink-0" data-path="home" href="#">الرئيسية</a><a class="px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors shrink-0" data-path="cameras-and-lenses" href="#">الكاميرات والعدسات</a><a aria-current="page" class="px-space-md py-2 transition-colors shrink-0 text-primary font-bold bg-surface-container-high rounded-lg" data-path="microphones-and-audio" href="#">الميكروفونات والصوتيات</a><a class="px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors shrink-0" data-path="lighting-and-studio" href="#">الإضاءة والاستوديو</a><a class="px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors shrink-0" data-path="tripods-and-gimbals" href="#">الترايبود والمثبتات</a><a class="px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors shrink-0" data-path="mobile-gear" href="#">مستلزمات الموبايل</a><a class="px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors shrink-0" data-path="exclusive-deals" href="#">عروض حصرية</a></nav></div></div></header><main class="w-full pt-[172px] bg-background min-h-screen"><div class="flex flex-col w-full">
-<!-- Top Ambient Glow -->
-<div class="relative w-full overflow-hidden">
-<div class="absolute -top-32 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
-<div class="absolute top-20 left-10 w-80 h-80 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
-<div class="max-w-7xl mx-auto px-gutter py-space-md">
-<!-- Breadcrumb Bar -->
-<nav class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant mb-space-md">
-<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
-<span class="material-symbols-outlined text-[16px]">home</span>
-<span>الرئيسية</span>
-</a>
-<span class="material-symbols-outlined text-[14px] text-outline opacity-60">chevron_left</span>
-<a class="hover:text-primary transition-colors" href="#">الميكروفونات والصوتيات</a>
-<span class="material-symbols-outlined text-[14px] text-outline opacity-60">chevron_left</span>
-<span class="text-primary font-semibold">مايكات وايرلس واستوديو</span>
-</nav>
-<!-- Category Hero Banner -->
-<div class="relative bg-surface-container rounded-xl p-space-lg shadow-xl overflow-hidden mb-space-lg">
-<div class="absolute top-0 right-0 w-2 h-full bg-primary"></div>
-<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg relative z-10">
-<div class="flex flex-col gap-space-xs max-w-3xl">
-<div class="flex flex-wrap items-center gap-space-sm mb-1">
-<span class="bg-surface-container-highest text-primary font-label-sm text-label-sm px-space-sm py-1 rounded flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">graphic_eq</span>
-<span>متجر الصوتيات المتخصص</span>
-</span>
-<span class="bg-surface-container-high text-on-surface font-label-sm text-label-sm px-space-sm py-1 rounded flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px] text-primary">bolt</span>
-<span>تسليم فوري في الضفة والقدس</span>
-</span>
-<span class="bg-primary/10 text-primary font-label-sm text-label-sm px-space-sm py-1 rounded">
-                كفالة حقيقية معتمدة
-              </span>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{colors:{surface:'#FFFFFF','surface-container-low':'#F8FAFC','surface-container':'#F1F5F9','on-surface':'#0F172A','on-surface-variant':'#64748B',outline:'#E2E8F0',primary:'#2563EB','primary-container':'#DBEAFE','on-primary':'#FFFFFF','on-primary-container':'#1E40AF',secondary:'#0F172A','on-secondary':'#FFFFFF','success':'#16A34A'},fontFamily:{body:['Cairo','Inter','sans-serif'],headline:['Cairo','sans-serif']}}}}</script></head><body class="bg-surface font-body text-on-surface antialiased"><header class="fixed top-0 w-full z-50"><div class="bg-surface-container-low border-b border-outline text-[12px] font-medium text-on-surface-variant"><div class="max-w-7xl mx-auto px-6 lg:px-12 h-9 flex items-center justify-between"><div class="flex items-center gap-3 truncate"><span class="material-symbols-outlined text-[15px] text-primary">local_shipping</span><span>توصيل سريع لجميع مناطق الضفة الغربية والقدس</span><span class="text-outline">|</span><span>معرض الخليل - واد الهرية</span><span class="text-outline">|</span><span class="font-medium" dir="ltr">0568234539</span></div><div class="flex items-center gap-4 shrink-0"><button class="hover:text-primary transition-colors text-[11px] font-bold">EN</button><span class="text-outline">/</span><span class="text-primary font-bold text-[11px]">عربي</span></div></div></div><div class="bg-surface/90 backdrop-blur-xl border-b border-outline"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-6"><div class="flex items-center gap-4 shrink-0"><img alt="Al Ahram Photography Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCNgJoafCUg3KcB_X5S_Ex1Nl-iBw7oQIUDXR9CcC4RYWCq-DdgevGwq83OPUTANwL4OuhLo1sH50TyKAXrXGyzXcuq7BZZcHz1F7syz23AGDca0uc2K78KACUDi8D-3HXCA9xX5O3Z-Ig_vCtRp9OhXu4Lh1e6D-YRkMD8ARR7YDQKxRrR9QSh_thMzRrUwYBiXSYf7IleBHhRbX2FMQ3GrvfjWIbC9cwnOzQKxlaR"/><div class="hidden sm:flex flex-col"><span class="text-sm font-bold text-on-surface leading-tight">الأهرام للتصوير</span><span class="text-[10px] tracking-wide text-on-surface-variant font-medium">AL AHRAM STORE</span></div></div><div class="flex-1 max-w-xl mx-4 hidden md:block"><div class="relative flex items-center"><input class="w-full h-11 pr-11 pl-4 rounded-full bg-surface-container-low border border-outline text-xs text-on-surface focus:outline-none focus:border-primary focus:bg-surface transition-all placeholder:text-on-surface-variant" placeholder="ابحث عن كاميرا، عدسة، مايك، إضاءة..." type="text"/><span class="material-symbols-outlined absolute right-4 text-on-surface-variant text-[20px] pointer-events-none">search</span></div></div><div class="flex items-center gap-3 shrink-0"><a class="hidden lg:inline-flex items-center gap-2 h-10 px-4 rounded-full bg-emerald-50 text-success border border-emerald-200 text-xs font-semibold hover:bg-success hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-[18px]">chat</span><span>استشارة سريعة</span></a><button class="relative p-2.5 rounded-full hover:bg-surface-container-low transition-colors text-on-surface"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1.5 left-1.5 h-4 w-4 rounded-full bg-primary text-on-primary text-[10px] font-bold flex items-center justify-center">2</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="max-w-7xl mx-auto px-6 lg:px-12 overflow-x-auto border-t border-outline/50"><nav class="flex items-center gap-8 py-2.5 text-xs font-semibold whitespace-nowrap" data-active-classes="text-primary font-bold border-b-2 border-primary"><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="home" href="#">الرئيسية</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="cameras-and-lenses" href="#">الكاميرات والعدسات</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="audio" href="#">الصوتيات</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="lighting" href="#">الإضاءة</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="tripods-and-gimbals" href="#">الترايبود والمثبتات</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="mobile-accessories" href="#">مستلزمات الموبايل</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="special-offers" href="#">العروض الخاصة</a></nav></div></div></header><main class="w-full pt-[137px] bg-surface min-h-[716px]"><div class="flex flex-col w-full bg-[#FFFFFF] text-[#0F172A]">
+<!-- Breadcrumb & Header Section -->
+<div class="max-w-7xl mx-auto px-6 lg:px-12 pt-8 pb-6 w-full">
+<div class="flex items-center gap-2 text-xs font-medium text-[#64748B] mb-4">
+<a class="hover:text-[#2563EB] transition-colors" href="#">الرئيسية</a>
+<span class="material-symbols-outlined text-[14px]">chevron_left</span>
+<span class="text-[#0F172A] font-semibold">الميكروفونات والصوتيات</span>
 </div>
-<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">
-              الميكروفونات ومعدات الصوت الاحترافية
-            </h1>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              أقوى مايكات البودكاست وصناع المحتوى، المقابلات التلفزيونية والسينمائية من كبرى العلامات العالمية (DJI، RØDE، Hollyland، Boya) مع كفالة أصلية وتوصيل معتمد لجميع محافظات الضفة والقدس الشريف.
-            </p>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-6">
+<div>
+<h1 class="text-3xl lg:text-4xl font-extrabold tracking-tight text-[#0F172A] mb-2 font-headline">الميكروفونات ومعدات الصوت الاحترافية</h1>
+<p class="text-sm text-[#64748B]">استكشف أفضل معدات تسجيل الصوت اللاسلكية والموجهة لصناع المحتوى والاستوديوهات في فلسطين</p>
 </div>
-<!-- Quick Consultation Card -->
-<div class="shrink-0 bg-surface-container-high p-space-md rounded-xl flex flex-col gap-space-xs shadow-md">
-<div class="flex items-center gap-2 text-primary font-label-md text-label-md">
-<span class="material-symbols-outlined text-[20px]">headset_mic</span>
-<span>استشارة خبير صوت مجاناً</span>
-</div>
-<p class="font-body-sm text-body-sm text-on-surface-variant">مساعدتك في فحص التوافق مع هاتفك أو كاميرتك</p>
-<a class="mt-1 bg-[#25D366] hover:bg-[#20ba59] text-white font-label-md text-label-md py-2 px-space-md rounded-lg flex items-center justify-center gap-2 transition-all shadow-md" href="https://wa.me/970568234539" rel="noopener" target="_blank">
-<span class="material-symbols-outlined text-[18px]">chat</span>
-<span>تواصل واتساب مباشر (0568234539)</span>
-</a>
-</div>
-</div>
-</div>
-<!-- Controls & Active Filters Bar -->
-<div class="bg-surface-container-low rounded-xl p-space-md mb-space-lg flex flex-col gap-space-sm shadow-md">
-<div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md">
-<!-- In-category Search Box -->
-<div class="flex-1 max-w-lg">
-<div class="flex items-center bg-surface-container-highest rounded-lg px-space-sm py-2 gap-space-xs">
-<span class="material-symbols-outlined text-outline text-[20px]">search</span>
-<input class="bg-transparent w-full text-on-surface font-body-sm text-body-sm placeholder:text-outline outline-none" placeholder="ابحث بالاسم، الموديل، الميزة: 32-bit float, DJI Mic..." type="text" value=""/>
-<button class="bg-surface-container-high text-primary hover:bg-surface-bright px-space-sm py-1 rounded text-label-sm font-label-sm transition-colors">بحث</button>
-</div>
-</div>
-<!-- Counter, Sorting & View Toggle -->
-<div class="flex items-center justify-between md:justify-end gap-space-md flex-wrap">
-<div class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant">
-<span class="text-primary font-bold">9</span>
-<span>منتجات معروضة من أصل</span>
-<span class="font-semibold text-on-surface">24</span>
-</div>
-<!-- Sort Dropdown -->
-<div class="flex items-center gap-2 bg-surface-container-highest rounded-lg px-space-sm py-1.5">
-<span class="material-symbols-outlined text-outline text-[18px]">swap_vert</span>
-<select class="bg-transparent text-on-surface font-label-md text-label-md outline-none cursor-pointer">
-<option class="bg-surface-container-highest" value="bestseller">الترتيب حسب: الأكثر مبيعاً</option>
-<option class="bg-surface-container-highest" value="price_low">الأقل سعراً</option>
-<option class="bg-surface-container-highest" value="price_high">الأعلى سعراً</option>
-<option class="bg-surface-container-highest" value="newest">وصل حديثاً للفرع</option>
+<div class="flex items-center gap-3 shrink-0">
+<div class="relative">
+<select class="appearance-none bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-semibold text-[#0F172A] rounded-xl px-4 py-2.5 pl-10 focus:outline-none focus:border-[#2563EB] transition-all cursor-pointer">
+<option>ترتيب حسب: الأكثر مبيعاً</option>
+<option>السعر: من الأقل للأعلى</option>
+<option>السعر: من الأعلى للأقل</option>
+<option>الوصول حديثاً</option>
 </select>
-</div>
-<!-- View Switcher -->
-<div class="flex items-center bg-surface-container-highest rounded-lg p-0.5">
-<button class="p-1.5 rounded bg-surface-container text-primary shadow" title="عرض شبكي">
-<span class="material-symbols-outlined text-[18px] block">grid_view</span>
-</button>
-<button class="p-1.5 rounded text-outline hover:text-on-surface transition-colors" title="عرض أفقي">
-<span class="material-symbols-outlined text-[18px] block">view_list</span>
-</button>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[#64748B] text-[18px] pointer-events-none">expand_more</span>
 </div>
 </div>
 </div>
-<!-- Active Filter Badges Strip -->
-<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
-<span class="font-label-sm text-label-sm text-outline ml-1">التصفيات النشطة:</span>
-<div class="inline-flex items-center gap-1 bg-surface-container-high px-space-sm py-1 rounded font-label-sm text-label-sm text-on-surface">
-<span>الماركة: DJI, RØDE, Hollyland</span>
-<button class="hover:text-error flex items-center transition-colors">
-<span class="material-symbols-outlined text-[14px]">close</span>
-</button>
-</div>
-<div class="inline-flex items-center gap-1 bg-surface-container-high px-space-sm py-1 rounded font-label-sm text-label-sm text-on-surface">
-<span>التوافر: متوفر في الخليل</span>
-<button class="hover:text-error flex items-center transition-colors">
-<span class="material-symbols-outlined text-[14px]">close</span>
-</button>
-</div>
-<div class="inline-flex items-center gap-1 bg-surface-container-high px-space-sm py-1 rounded font-label-sm text-label-sm text-on-surface">
-<span>النوع: لاسلكي للمحتوى والريلز</span>
-<button class="hover:text-error flex items-center transition-colors">
-<span class="material-symbols-outlined text-[14px]">close</span>
-</button>
-</div>
-<button class="font-label-sm text-label-sm text-primary hover:text-primary-fixed underline transition-colors mr-2">
-            مسح الكل
-          </button>
-</div>
-</div>
-<!-- Main Layout: 12-Column Grid -->
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
-<!-- SIDEBAR FILTERS (4 Cols on desktop) -->
-<aside class="lg:col-span-3 flex flex-col gap-space-md order-2 lg:order-1">
-<div class="bg-surface-container rounded-xl p-space-md shadow-xl flex flex-col gap-space-lg">
-<!-- Sidebar Header -->
-<div class="flex items-center justify-between pb-space-sm">
-<div class="flex items-center gap-2 text-on-surface font-headline-sm text-headline-sm">
-<span class="material-symbols-outlined text-primary text-[22px]">tune</span>
-<span>تصفية النتائج</span>
-</div>
-<button class="font-label-sm text-label-sm text-outline hover:text-primary transition-colors flex items-center gap-0.5">
-<span class="material-symbols-outlined text-[14px]">restart_alt</span>
-<span>إعادة ضبط</span>
-</button>
-</div>
-<!-- Categories Filter -->
-<div class="flex flex-col gap-space-xs">
-<span class="font-label-lg text-label-lg text-primary font-bold flex items-center justify-between">
-<span>نوع المايكروفون</span>
-<span class="material-symbols-outlined text-[18px]">expand_more</span>
+<!-- Active Filter Pills -->
+<div class="flex items-center gap-2 flex-wrap pt-4">
+<span class="text-xs text-[#64748B] ml-2">الفلاتر النشطة:</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#DBEAFE] text-[#1E40AF] text-xs font-semibold">
+<span>الصوتيات والمايكروفونات</span>
+<span class="material-symbols-outlined text-[14px] cursor-pointer hover:opacity-75">close</span>
 </span>
-<div class="flex flex-col gap-2 pt-1 font-body-sm text-body-sm">
-<label class="flex items-center justify-between group cursor-pointer text-on-surface">
-<div class="flex items-center gap-2">
-<input checked="" class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors font-medium">مايكات لاسلكية مزدوجة (Dual)</span>
-</div>
-<span class="font-label-sm text-label-sm text-outline bg-surface-container-high px-1.5 py-0.5 rounded">18</span>
-</label>
-<label class="flex items-center justify-between group cursor-pointer text-on-surface-variant">
-<div class="flex items-center gap-2">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors">مايكات شوتجن للكاميرات (Shotgun)</span>
-</div>
-<span class="font-label-sm text-label-sm text-outline bg-surface-container-high px-1.5 py-0.5 rounded">9</span>
-</label>
-<label class="flex items-center justify-between group cursor-pointer text-on-surface-variant">
-<div class="flex items-center gap-2">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors">مايكات البودكاست والـ USB</span>
-</div>
-<span class="font-label-sm text-label-sm text-outline bg-surface-container-high px-1.5 py-0.5 rounded">12</span>
-</label>
-<label class="flex items-center justify-between group cursor-pointer text-on-surface-variant">
-<div class="flex items-center gap-2">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors">كبسولات ولافالير احترافية (Lavalier)</span>
-</div>
-<span class="font-label-sm text-label-sm text-outline bg-surface-container-high px-1.5 py-0.5 rounded">6</span>
-</label>
-<label class="flex items-center justify-between group cursor-pointer text-on-surface-variant">
-<div class="flex items-center gap-2">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors">مسجلات صوتية Field Recorders</span>
-</div>
-<span class="font-label-sm text-label-sm text-outline bg-surface-container-high px-1.5 py-0.5 rounded">4</span>
-</label>
-</div>
-</div>
-<!-- Brand Filter -->
-<div class="flex flex-col gap-space-xs">
-<span class="font-label-lg text-label-lg text-primary font-bold flex items-center justify-between">
-<span>العلامة التجارية (Brands)</span>
-<span class="material-symbols-outlined text-[18px]">expand_more</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F1F5F9] text-[#0F172A] text-xs font-semibold">
+<span>متوفر في معرض الخليل</span>
+<span class="material-symbols-outlined text-[14px] cursor-pointer hover:opacity-75">close</span>
 </span>
-<div class="grid grid-cols-2 gap-2 pt-1 font-body-sm text-body-sm">
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface">
-<input checked="" class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors font-semibold">DJI</span>
+<button class="text-xs font-bold text-[#2563EB] hover:underline mr-2">مسح الكل</button>
+</div>
+</div>
+<!-- Main Content Layout (Sidebar + Grid) -->
+<div class="max-w-7xl mx-auto px-6 lg:px-12 pb-20 w-full">
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+<!-- Right-side RTL Clean Filter Sidebar -->
+<aside class="lg:col-span-1 space-y-6">
+<div class="bg-[#F8FAFC] rounded-2xl p-6 border border-[#E2E8F0]/60 space-y-6 sticky top-36">
+<div class="flex items-center justify-between pb-4 border-b border-[#E2E8F0]">
+<h3 class="text-sm font-bold text-[#0F172A] flex items-center gap-2">
+<span class="material-symbols-outlined text-[#2563EB] text-[18px]">tune</span>
+              تصفية النتائج
+            </h3>
+<span class="text-[11px] bg-[#DBEAFE] text-[#1E40AF] px-2 py-0.5 rounded-full font-semibold">9 منتجات</span>
+</div>
+<!-- Categories -->
+<div class="space-y-3">
+<h4 class="text-xs font-bold uppercase tracking-wider text-[#0F172A]">الأقسام</h4>
+<div class="space-y-2 text-xs">
+<label class="flex items-center gap-2.5 text-[#64748B] hover:text-[#0F172A] cursor-pointer">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>كاميرات وميرورليس</span>
 </label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface">
-<input checked="" class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors font-semibold">RØDE</span>
+<label class="flex items-center gap-2.5 text-[#64748B] hover:text-[#0F172A] cursor-pointer">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>العدسات الاحترافية</span>
 </label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface">
-<input checked="" class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors font-semibold">Hollyland</span>
+<label class="flex items-center gap-2.5 text-[#0F172A] font-bold cursor-pointer">
+<input checked="" class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span class="text-[#2563EB]">مايكروفونات لاسلكية</span>
 </label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface">
-<input checked="" class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors font-semibold">Boya</span>
+<label class="flex items-center gap-2.5 text-[#64748B] hover:text-[#0F172A] cursor-pointer">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>إضاءة LED و RGB</span>
 </label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface-variant">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors">Godox</span>
+<label class="flex items-center gap-2.5 text-[#64748B] hover:text-[#0F172A] cursor-pointer">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>ترايبود ومثبتات حركة</span>
 </label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface-variant">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors">Comica</span>
-</label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface-variant">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors">Moma</span>
-</label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface-variant">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors">Takstar</span>
+<label class="flex items-center gap-2.5 text-[#64748B] hover:text-[#0F172A] cursor-pointer">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>مستلزمات الموبايل</span>
 </label>
 </div>
 </div>
-<!-- Price Range Filter -->
-<div class="flex flex-col gap-space-xs">
+<!-- Brand Checkboxes -->
+<div class="space-y-3 pt-4 border-t border-[#E2E8F0]">
+<h4 class="text-xs font-bold uppercase tracking-wider text-[#0F172A]">الماركات</h4>
+<div class="space-y-2 text-xs max-h-48 overflow-y-auto pl-1">
+<label class="flex items-center justify-between text-[#0F172A] cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input checked="" class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>DJI</span>
+</div>
+<span class="text-[10px] text-[#64748B]">2</span>
+</label>
+<label class="flex items-center justify-between text-[#0F172A] cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input checked="" class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>RØDE</span>
+</div>
+<span class="text-[10px] text-[#64748B]">1</span>
+</label>
+<label class="flex items-center justify-between text-[#0F172A] cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input checked="" class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>Hollyland</span>
+</div>
+<span class="text-[10px] text-[#64748B]">1</span>
+</label>
+<label class="flex items-center justify-between text-[#0F172A] cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input checked="" class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>Boya</span>
+</div>
+<span class="text-[10px] text-[#64748B]">1</span>
+</label>
+<label class="flex items-center justify-between text-[#0F172A] cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>Godox</span>
+</div>
+<span class="text-[10px] text-[#64748B]">1</span>
+</label>
+<label class="flex items-center justify-between text-[#0F172A] cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>Comica</span>
+</div>
+<span class="text-[10px] text-[#64748B]">1</span>
+</label>
+<label class="flex items-center justify-between text-[#0F172A] cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>Takstar</span>
+</div>
+<span class="text-[10px] text-[#64748B]">1</span>
+</label>
+<label class="flex items-center justify-between text-[#0F172A] cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input class="rounded border-[#E2E8F0] text-[#2563EB] focus:ring-[#2563EB]" type="checkbox"/>
+<span>Moma</span>
+</div>
+<span class="text-[10px] text-[#64748B]">2</span>
+</label>
+</div>
+</div>
+<!-- Price Slider -->
+<div class="space-y-3 pt-4 border-t border-[#E2E8F0]">
 <div class="flex items-center justify-between">
-<span class="font-label-lg text-label-lg text-primary font-bold">نطاق السعر (شيكل ₪)</span>
-<span class="font-label-sm text-label-sm text-on-surface">100 - 8,000 ₪</span>
+<h4 class="text-xs font-bold uppercase tracking-wider text-[#0F172A]">السعر (₪)</h4>
+<span class="text-xs font-bold text-[#2563EB]">100 ₪ - 8,000 ₪</span>
 </div>
-<!-- Visual dual slider mockup -->
-<div class="relative py-3">
-<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
-<div class="h-full bg-primary" style="margin-right: 5%; width: 75%;"></div>
-</div>
-<div class="absolute right-[5%] top-1 w-4 h-4 rounded-full bg-primary shadow-lg cursor-pointer transform -translate-y-0.5"></div>
-<div class="absolute right-[80%] top-1 w-4 h-4 rounded-full bg-primary shadow-lg cursor-pointer transform -translate-y-0.5"></div>
-</div>
-<div class="flex items-center gap-2 pt-1">
-<div class="flex-1 bg-surface-container-high rounded p-1.5 flex items-center justify-between">
-<span class="font-label-sm text-[10px] text-outline">من:</span>
-<span class="font-label-md text-label-md text-on-surface font-bold">100 ₪</span>
-</div>
-<span class="text-outline text-label-sm">-</span>
-<div class="flex-1 bg-surface-container-high rounded p-1.5 flex items-center justify-between">
-<span class="font-label-sm text-[10px] text-outline">إلى:</span>
-<span class="font-label-md text-label-md text-on-surface font-bold">8,000 ₪</span>
+<input class="w-full accent-[#2563EB] bg-[#E2E8F0] h-1.5 rounded-lg cursor-pointer" max="8000" min="100" type="range" value="8000"/>
+<div class="flex items-center justify-between text-[10px] text-[#64748B]">
+<span>100 ₪</span>
+<span>8,000 ₪</span>
 </div>
 </div>
+<!-- Store Availability Switch -->
+<div class="pt-4 border-t border-[#E2E8F0]">
+<label class="flex items-center justify-between cursor-pointer">
+<span class="text-xs font-bold text-[#0F172A]">متوفر في معرض الخليل</span>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-[#E2E8F0] peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-white after:border-[#E2E8F0] after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-[#2563EB]"></div>
 </div>
-<!-- Warranty & Availability Filters -->
-<div class="flex flex-col gap-space-xs">
-<span class="font-label-lg text-label-lg text-primary font-bold">حالة التوفر والضمان</span>
-<div class="flex flex-col gap-2 pt-1 font-body-sm text-body-sm">
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface">
-<input checked="" class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors flex items-center gap-1">
-<span class="material-symbols-outlined text-primary text-[16px]">storefront</span>
-<span>متوفر للاستلام الفوري بالخليل</span>
-</span>
 </label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface-variant">
-<input class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors flex items-center gap-1">
-<span class="material-symbols-outlined text-primary text-[16px]">local_fire_department</span>
-<span>عروض وخصومات خاصة فقط</span>
-</span>
-</label>
-<label class="flex items-center gap-2 group cursor-pointer text-on-surface">
-<input checked="" class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
-<span class="group-hover:text-primary transition-colors flex items-center gap-1">
-<span class="material-symbols-outlined text-primary text-[16px]">verified</span>
-<span>كفالة وكيل رسمية معتمدة</span>
-</span>
-</label>
-</div>
-</div>
-<!-- Apply Button -->
-<button class="w-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg py-3 rounded-lg flex items-center justify-center gap-2 transition-all shadow-[0_4px_16px_rgba(212,175,55,0.25)] font-bold">
-<span class="material-symbols-outlined text-[20px]">filter_alt</span>
-<span>تطبيق التصفية (9 منتجات)</span>
-</button>
-<!-- Trust Badge Card -->
-<div class="bg-surface-container-high p-space-sm rounded-lg flex items-start gap-space-xs">
-<span class="material-symbols-outlined text-primary text-[24px] shrink-0 mt-0.5">verified_user</span>
-<div class="flex flex-col gap-0.5">
-<span class="font-label-md text-label-md text-on-surface font-bold">ضمان الأهرام الأصلي</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">
-                  جميع الأجهزة مبرمجة ومفحوصة قبل التسليم مع دعم فني مستمر، وتوفير كافة قطع الغيار والملحقات.
-                </p>
-</div>
 </div>
 </div>
 </aside>
-<!-- PRODUCT GRID (9 Dual-Zone Cards, 3-Cols on Desktop) -->
-<main class="lg:col-span-9 flex flex-col gap-space-lg order-1 lg:order-2">
-<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-space-md">
-<!-- CARD 1: DJI Mic 3 -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<!-- Top Stage (Light Pedestal) -->
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-primary text-on-primary font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    الأكثر مبيعاً
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    DJI
-                  </span>
+<!-- 3-Column Gallery-Clean Product Grid -->
+<div class="lg:col-span-3">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Product 1 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<span class="absolute top-3 right-3 bg-[#DBEAFE] text-[#1E40AF] text-[10px] font-bold px-2.5 py-1 rounded-full">الأكثر مبيعاً</span>
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="High-end professional DJI Mic 3 dual-channel wireless microphone transmitter and receiver charging case on a pristine white studio background with soft natural lighting and sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuMMAWENhbGILYMuvUWU-74FdR9JKsm8ldcXZg94gEZhnKYy8q0HgqraSinBd1Tw3KXzxy0oFY2us--1PSkpapqNN4NWX-tOcur3MNoXtl8x-uOoQ076zNLLK53hi5bdmuDVrhyS7bqte6BNdWmxpWsBAQoibPbWiVSyARDeeKYiQpyjJZ6uTKune7xBEBRr1Pn8IPnFWNHJuGMosV7l8SF4oJpVhnhNmPXlaMFrzeYic1chk-TX3-0dvNoQE6NA"/>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">DJI</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">DJI Mic 3</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">32-bit Float</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">مدى 250م</span>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">1,200 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="DJI Mic professional dual wireless microphone transmitter and receiver system resting inside open sleek charging case, high-contrast studio white product display photography with crisp shadows, pro audio gear luxury styling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8UgNWaWROpuROkN8nfQ5vNw7iTWlSg8ubtEPPfbgwINvqE-7Bgm3iZaD5_6-XdzlR2eIhPnwKR0zMU_Rx-dS6hwBeEUkKEfgvrzHRrWJMLiTAZ-nTdJmRWNiZ3uD0b0zNeBcaPxSLV74irT_XSjD_Apif7MaBEcX1yf8V0vnpCcmZRj40qh2hFTLDu7Me3MYsHibQ5RTfYw8QasGDiLOkZf20DzVwXaVfyH8oudDLeRdsglh5xxgFXbUwUyBK1w"/>
-</div>
-<!-- Lower Spec Deck (Obsidian) -->
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">sensors</span>
-<span>لاسلكي احترافي مزدوج</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    DJI Mic 3 — نظام مايك لاسلكي احترافي
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    مدى 250م • تسجيل داخلي 32-bit Float • عزل ذكي للضوضاء • علبة شحن 24 ساعة
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-[#25D366] flex items-center gap-1">
-<span class="w-2 h-2 rounded-full bg-[#25D366] animate-pulse"></span>
-<span>متوفر بالمعرض - شحن فوري</span>
-</span>
-<span class="font-label-sm text-label-sm text-error bg-error/10 px-1.5 py-0.2 rounded font-bold">
-                      وفر 150 ₪
-                    </span>
-</div>
-<!-- Price & Action -->
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">1,200 ₪</span>
-<span class="font-label-sm text-label-sm text-outline line-through">1,350 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=أرغب+بطلب+DJI+Mic+3" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
+<!-- Product 2 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="RØDE Wireless GO Gen 3 compact wireless microphone system with clip-on transmitters and bright OLED screen on clean light studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ0upeKBeYkXIHhoQW7NcVZaQHotSUJ-54JtRSvCtxEZKeNqe9gnGKJyRSD1v9IiC-4woXcm9Tj7EJUcWN8UUHRV5P9umWsedj7epCc2Ioh_NJtGitJXO0pjh_-l8Pvs_k4i6vV1xzRvTUDZIEFTr5TULTn7fTMM1ES-uR5tkAIMVhCdkFRG3Z6C-emgcHxo98qzkLTBBkCD-WHCrS-z_nrDqO3ZKbhkSaJSxVfZy2Bmhxk4AeGB22eCF5-GvxGA"/>
 </div>
-<!-- CARD 2: RØDE Wireless GO (Gen 3) -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-surface-container-high text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    مايك استوديو سينمائي
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    RØDE
-                  </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">RØDE</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">RØDE Wireless GO (Gen 3)</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">سعة داخلية</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">إلغاء ضوضاء</span>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">1,100 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="RØDE Wireless GO Gen 3 black compact audio transmitter and receiver units resting on white showroom pedestal with subtle shadows, Australian pro audio gear design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB69Z7W0ZiMb8k3dQobpUfD5lqBM1wqi5hzoCR4EdmXDBJeGOt6w4_yC4sR-0CL3cyJ25GtoOATc99OZQCqRPRPfJVqqKbSVSI7mSdwNZJjhfR-l8gblzNHJc39vsttq5yJJD8vTmPKksdGxCtHtGK74h5nOBY8MBOoigpnG5MVnfMAzVp98TcY7MyQkKem6LtFVNQcObVCPZ3P41tsMPQrxfQThXVC27eZ-i9E4x4bgQ-556y0ga95SaGgcu7zgQ"/>
-</div>
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">mic</span>
-<span>إصدار البث والمقابلات</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    RØDE Wireless GO (Gen 3) Black
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    تسجيل 32-bit float داخلي • تقنية GainAssist • متوافق مع الكاميرات والموبايل واللابتوب
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">store</span>
-<span>معرض الخليل</span>
-</span>
-<span class="font-label-sm text-label-sm text-on-surface-variant">كفالة سنة</span>
-</div>
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">1,100 ₪</span>
-<span class="font-label-sm text-label-sm text-outline line-through">1,250 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=أرغب+بطلب+Rode+Wireless+Go" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
+<!-- Product 3 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<span class="absolute top-3 right-3 bg-emerald-100 text-emerald-700 text-[10px] font-bold px-2.5 py-1 rounded-full">عرض خاص</span>
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="HOLLYLAND LARK M2 ultra-small wearable clip-on wireless microphone with stylish metallic button design for mobile and camera content creators." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTxTt45W0s1hxRHP8vC_wiakizXcCtWZvrrX2YkF3wgvmnrjQIoVzyMNEI6xYctbRqPi2iQSD5SptSOSROZ8W1ep3868sCXcw7C8E74JD15e6enZEuKMtQBdxFnm18sTtCTMT1MgpV-vfd54_q99pQCoLyqXdcAZKX99PATbodRQ4QHU3e0bO6EasRK_lZtlV7zJhbbOKuYpGXANGE4chJYCWdCh4T1bqHzhpofOPP5HXMxcXm2H7iz4yyAzJo0Q"/>
 </div>
-<!-- CARD 3: HOLLYLAND LARK M2 Combo -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-error text-white font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    عرض خاص 🔥
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    HOLLYLAND
-                  </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">HOLLYLAND</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">HOLLYLAND LARK M2</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">وزن 9 جرام</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">ENC إلغاء ضوضاء</span>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">400 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="Hollyland Lark M2 combo microphone with miniature button design transmitters and charging dock on bright pure white studio surface, sleek cinematic mobile gear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFLvJWYcukM5zOzufunJBPlpYwSgjHkVOLoiu7VEAYcxUB21_LmUnYUQtqH2QXjdR9AJ2EsFGKkdZ9LfieuZFMNX1t6d5d9j913sKmxEYW6GmISMxIEqrQEWTJDDMq3nD-omuP13q_bwfOhLVhh9gfvV-41lWWPb5oiP09aRPqqpjcIcWY6qwRGTLA_l3bcQJsC4NUkLCMREmtq0qaJZqMGfw8akGkn2cP6w7s4Wi3HRKNCCUb4-Gsc8XMh9tilg"/>
-</div>
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">radio_button_checked</span>
-<span>كمبو شامل (كاميرا + هاتف)</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    HOLLYLAND LARK M2 Combo
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    الزر الأصغر حجماً والأخف وزناً 9 غرام • بطارية 40 ساعة • صوت Hi-Fi نقي وعزل فوري
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-tertiary-container bg-error-container/40 px-1.5 py-0.2 rounded font-bold">
-                      متوفر 6 قطع فقط
-                    </span>
-<span class="font-label-sm text-label-sm text-primary font-bold">
-                      توفير 80 ₪
-                    </span>
-</div>
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">400 ₪</span>
-<span class="font-label-sm text-label-sm text-outline line-through">480 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=طلب+Hollyland+Lark+M2" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
+<!-- Product 4 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="BOYA BY-XM6-S2 dual channel wireless microphone system with digital display and charging case on soft white studio backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn9HMD87V7UocX1A8IkKJg3ylcOfN1s70sWeUwSBjE3xYDsB16Q4g3dgOmlf-Tr0plWvhUIjJB93AuhfJHbfjn-LOo1dUWY8fUZt2V7OtUhR9Z2XoFGelpm1JnSL3Z9ryRjqQ_P5AiTpb_5er63qZF0tnebryMtiGG4vmJc2E3IRqQXoqOSSNDrEZxng4B5J7lSMsaKDaP3N64KYpWK4UH29rjAyELUoVE6roi2GSlm_DSDR7dkPw4tJqkd8aO0A"/>
 </div>
-<!-- CARD 4: BOYA BY-XM6-S2 -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-surface-container-high text-primary font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    قيمة ممتازة
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    BOYA
-                  </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">BOYA</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">BOYA BY-XM6-S2</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">2.4GHz</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">شاشة OLED</span>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">400 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="Boya BY-XM6 S2 dual-channel wireless microphone system with OLED display screens on clean modern white display tabletop, studio studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyMAfaCAHQiitTr9SzZdZOAZyMgoa5W6Ge888OsU4ir32nyKa5CY5Oz4s3X00pLm_2yhilVgVICF2rOLvf-8lB1PLB1COQEQHkCejmK0s6OpAPcck14GDEgJWQ98Z41zur1orf8u50vu-z4OLfc7H6BBd0UbvLZQf0wnopMnyYIsHDV5hHdGFiKMWXr1XQrDDYLYBs9ZyBJMU9jSlnzMr4i1otMYKzszqlVe2cOTF_2XxmwLNY3eKEGc8f4mOkXA"/>
-</div>
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">equalizer</span>
-<span>مايك مدمج لشخصين</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    BOYA BY-XM6-S2 Ultracompact
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    شاشة OLED مدمجة • مدى 100م • شحن بكابل Type-C • كابلات للكاميرات والآيفون مرفقة
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-[#25D366] flex items-center gap-1">
-<span class="w-1.5 h-1.5 rounded-full bg-[#25D366]"></span>
-<span>جاهز للتسليم الفوري</span>
-</span>
-<span class="font-label-sm text-label-sm text-outline">خصم 90 ₪</span>
-</div>
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">400 ₪</span>
-<span class="font-label-sm text-label-sm text-outline line-through">490 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=طلب+Boya+XM6" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
+<!-- Product 5 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="Godox MoveLink II M2 compact wireless microphone system with dual transmitters and receiver charging dock." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAedwHTQE_SspGZYdg0oaHSA9L91-lLONhxthmbI_D8Ts944Us5eglwmJfkja86gVemaHirLiRRMajl7tEPXiAbTU1sC3eUCvPKCCS38wW_yYWYFtL0UUbHtPfsaYy-E8ciCv8lOdp8nAHdhr8taL6veMcj70qL1ftlFF0ybVwtgUlmDRG-0Ss3E0AC7lIMwDHbLRGU4On8d7aZbV-kSuQBI5RlPzti9q_rTZSif3dp0kIkfYnRKRmO80bKnF8zYQ"/>
 </div>
-<!-- CARD 5: Godox MoveLink II M2 -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-primary/20 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    توصية الأهرام
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    GODOX
-                  </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">Godox</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">Godox MoveLink II M2</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">صوت نقي</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">بطارية ممتازة</span>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">400 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="Godox MoveLink II M2 wireless microphone set with charging case and transmitters on clean bright high key studio background, videography accessories" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF0JAg6FePKjD-NCyI98IdWDZzmtRFq92zfLeYuTW6xrZebqAiH6yfOEHSODvB-tcOMHwpx0GQueG2rnJ8LjLzHkcqg3_kSHZ7pX3x1EG0aIo_am-Mml68dmFIZp998E41FSpA1TB75j_XWPDb_wT0REih385Je2WZMqVb5UVHgyp87suIJiCHyhetu5sS_bPxQDgL_SQfWUCGHUkPNIrN5ml1ZJeM45CfUOLRipIxeOZsOm18tm8orDBO1KKS8A"/>
-</div>
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">settings_voice</span>
-<span>مايك وايرلس متكامل</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    Godox MoveLink II M2
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    حقيبة شحن ذكية سريعة • مدى 100م • عزل تشويش بنقرة واحدة • كابلات كاملة
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">location_on</span>
-<span>متوفر في الخليل</span>
-</span>
-<span class="font-label-sm text-label-sm text-on-surface-variant">كفالة أصلية</span>
-</div>
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">400 ₪</span>
-<span class="font-label-sm text-label-sm text-outline line-through">460 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=طلب+Godox+MoveLink+II" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
+<!-- Product 6 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="MOMA LARK MIX professional audio wireless setup with sleek transmitter units and modern receiver." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtxBN0Kg7f3W-uytsfC5uuz8GqYRi3jLScjLJKaRlxNMxjQm-yXahITS-MWUSkyZG5mkHsuqOx0p-J1WGcdmx4O4iqiP0wNQMRF6t4_iTr7lPlmiHvGFEvcyYxBe1ktzlU1i1nmMoSXabVr8c_xiUK7ocrixrvn2gl4nhLRvrx2-31REHmPw8LGyZWf703ifk6cEe9ocyG41Uon8COwHsMHUnctjIbhJlwUimvKisQvYxVf7h4QTtQlej3CMTYUA"/>
 </div>
-<!-- CARD 6: MOMA LARK MIX Dual -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-surface-container-high text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    جديد
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    MOMA
-                  </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">Moma</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">MOMA LARK MIX</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">توافق واسع</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">ثبات عالي</span>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">400 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="Moma Lark Mix dual miniature clip-on microphone and receiver set, modern audio device setup on neutral white studio surface, professional gear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHrZFBm44_NUK0zxN13GDVUHET1cJPnv4XDukP8ZG9ayKtOPj7BKOVIC80fo9jAA3w2xDElUiuNj1GASpyaJit1s4rCN-UyiyvYv6IPz21iEbwujh5Tix2P2Jz43uBefiAPFm2cTq1Tt04pMObapPFZa12UPv2MZjBhkK5GswbZs2rnK8N7L5sIZnLIla54VwwWZjDCgGx5mxUtrqZ_cn-JtMTGvEaFbLjTqGOAJdxhAeHF_UhptSQAn6dVqpE5w"/>
-</div>
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">hearing</span>
-<span>عزل الضوضاء الفائق</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    MOMA LARK MIX Dual
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    تقنية ENC المتطورة • مشابك مغناطيسية سرية • خفيف ومثالي للمقابلات وصناع الريلز
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-on-surface-variant flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">inventory_2</span>
-<span>متوفر بالمستودع</span>
-</span>
-<span class="font-label-sm text-label-sm text-primary">ضمان سنة</span>
-</div>
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">400 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=طلب+Moma+Lark+Mix" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
+<!-- Product 7 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="MOMA LARK M1 compact wireless microphone featuring intelligent noise cancellation and sleek minimalist look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRy6yecssrdoMvB-YrVpqJo_kFurCd4A78EdXS1Gyz9oCzMQ_Vv-5zxzqcmi3y-gCdfqxUvbMKYHwsJRgxII6AadGfnC7wciMVtYXrXlif7LYMrRc2Jbz_T1KR9nTEECuoz8lXggHYY47vAjtDWNUjHGT_jabeix2mpZ9T1p9Bx4oMFC7RudmGe4x_QvGKnqXGxokXPVNrPdjwqONLdHDo6SOpIbzEtM27L6vEwSenNy5kE-SBaeeqFxZLwfyv_Q"/>
 </div>
-<!-- CARD 7: MOMA LARK M1 Duo Wireless -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-primary text-on-primary font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    الأفضل سعراً
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    MOMA
-                  </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">Moma</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">MOMA LARK M1</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">اقتصادية</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">سهل الاستخدام</span>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">290 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="Moma Lark M1 duo compact wireless clip-on microphone transmitter and receiver set placed neatly on light pedestal, crisp product showcase shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVp5uJevtiKWhI5qgW8lnqbQWEBcijQdplM96xJjGyR-oleB_f0PviTE44kRkibCFy37jjbc2L3z_pTh2BYol2XPGLTBj9_Cxttc1YhN6OLFQGT6ElRKm5YxP6xSzZGAcpvEbImct9su8wq21urZVa389Ec7_qcXFdHmaaacX4QcyTZoWb8CVE5DkJeHx_lrK64Gn81uE0fu5c8rNiXmXZ1A6OcW6Y8PildnFTaTOuYC8bU9LLlt1e2iisiZlQKg"/>
-</div>
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">podcasts</span>
-<span>مايك ثنائي اقتصادي</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    MOMA LARK M1 Duo Wireless
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    عزل ضوضاء ذكي HearClear • وزن 11.8 غرام • كفالة سنة رسمية • مثالي للمبتدئين
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-[#25D366] flex items-center gap-1">
-<span class="w-1.5 h-1.5 rounded-full bg-[#25D366]"></span>
-<span>متوفر بكثرة</span>
-</span>
-<span class="font-label-sm text-label-sm text-primary font-bold">
-                      تخفيض 70 ₪
-                    </span>
-</div>
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">290 ₪</span>
-<span class="font-label-sm text-label-sm text-outline line-through">360 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=طلب+Moma+Lark+M1" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
+<!-- Product 8 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="COMICA CVM-WS50H smartphone wireless microphone handle system for mobile journalism and live streaming." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4QjjLx8YmxSJsfmy4WDT-3mobAF8XxkR25q_LQgbYv96h-EDr3_vloUIjxXILOqLx3GTgpOL1EBmOec4tZW_Ah2TSr_eeHNzoe4Nm88bDLueOTXYymEEb5M8IyJzZnkLOcf4iUbqbQaaAM-dpuAqznGAcWqcYUuheYrSvdjIet9-lmZ4A83g-yaVgKxQefbpyVDX3OOWU6NENm5anlcDMVPqi9bqlHzNE1ENsdUqgNB5p83N3Ql7ujZjwgl6K_A"/>
 </div>
-<!-- CARD 8: COMICA CVM-WS50(H) Smartphone Rig Mic -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-surface-container-high text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    شامل حامل + مايك
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    COMICA
-                  </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">Comica</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">COMICA CVM-WS50(H)</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">مايك هاند</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">مخصص للموبايل</span>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">250 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="Comica CVM-WS50 smartphone video rig grip with built in wireless microphone receiver and electronic screen, commercial white pedestal studio shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz6Gbxma_bLk3zElqqpSWjcm4BAk79EoEqCREL6gvPYM43Kq4TNKs4KZ_ENK6zn0GUFiCTfsF3lFdoRNqFJ07h3ZQvIE_2x8m1O8kSTh5vPwK1yJUf9-Ycr6jI7NTNVysHN2HNNNZ0-0R_c3eC45sXQ8KLMBhDpHj0EnzVY1Rm9v0ev2OlKk3L97CvuDxaRMJ6EwzfsFO1dbI9jKBlX1krixGZiRbDPSjj2l4gqQ7XERThvbS170AqHNS-cyiviQ"/>
-</div>
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">smartphone</span>
-<span>عدة تصوير الموبايل</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    COMICA CVM-WS50(H) Rig Mic
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    قبضة تصوير معدنية مع حامل هاتف مدمج ورسيفر لاسلكي • شاشة مراقبة وبث مباشر
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-error bg-error/10 px-1.5 py-0.2 rounded font-bold">
-                      قطعتين فقط في الخليل
-                    </span>
-<span class="font-label-sm text-label-sm text-on-surface-variant">الخليل فوري</span>
-</div>
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">250 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=طلب+Comica+Rig+Mic" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
+<!-- Product 9 -->
+<div class="group bg-white rounded-2xl border border-[#E2E8F0] p-4 flex flex-col justify-between hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div>
+<div class="bg-[#F8FAFC] rounded-xl aspect-square flex items-center justify-center p-6 mb-4 relative overflow-hidden">
+<img class="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300" data-alt="TAKSTAR SGC-598 shotgun microphone for DSLR cameras with wind muff on white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWDJ5HjHkO1kOQ5o2JYpVqI0lnAfFZNoc_R1wZJ4wS8abpy111AeH64z3ipKd4imF92jteNAjDToakX8nKzBWiew28oVheQUxUvpinHl1IHCDkwxgVEUsJtyVxdgKYgXvRgATH014QQgzjFrz9ZSsAaAr6ydC6-CGVWUoRxLoOvrtC4LDw50v1loJl-n9g0_ZxCdy-Y7xxHyHpAzMH2GrQIuQ0UvMrQIZgOyeapP5GXYjeXCE1h9nVC5jvAQziOQ"/>
 </div>
-<!-- CARD 9: TAKSTAR SGC-598 Shotgun Mic -->
-<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
-<div class="relative bg-[#FAFAFA] p-space-md flex items-center justify-center min-h-[220px]">
-<div class="absolute top-2 right-2 z-10 flex flex-col gap-1 items-start">
-<span class="bg-surface-container-high text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded font-bold shadow-sm">
-                    مايك شوتجن موجه
-                  </span>
-<span class="bg-[#141414] text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded font-bold">
-                    TAKSTAR
-                  </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#2563EB]">Takstar</span>
+<h3 class="text-sm font-bold text-[#0F172A] mt-1 line-clamp-1">TAKSTAR SGC-598</h3>
+<div class="flex items-center gap-1.5 mt-2 flex-wrap">
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">مايك شوتجان</span>
+<span class="text-[10px] bg-[#F1F5F9] text-[#64748B] px-2 py-0.5 rounded font-medium">للكاميرات</span>
 </div>
-<div class="absolute top-2 left-2 z-10">
-<button class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-surface-dim hover:text-error flex items-center justify-center transition-colors shadow">
-<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<div class="mt-6 pt-4 border-t border-[#E2E8F0]/60 flex items-center justify-between gap-3">
+<div>
+<span class="text-[10px] text-[#64748B] block">السعر الشامل</span>
+<span class="text-base font-extrabold text-[#0F172A]">100 <span class="text-xs font-bold">₪</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Quick WhatsApp order" class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chat</span>
 </button>
-</div>
-<img class="w-48 h-44 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md" data-alt="Takstar SGC 598 shotgun directional camera-mount microphone with shock absorption mount and foam windscreen on clear studio pedestal, pro audio equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjY6Xv8VELDzyvdc7PJ2-ycxC7w25umgxF-WDzy9bI1dDM_GYvORebaR6wwKT8xGqZzOaxJs652XI5v25BEv74jeVFfm-anP_m4RcpuYvReEfLtm5IDRZPKb6JdzHjuv5hEwMhmvzZwm4nItj_8kM61T3QKEvk98FRRL7aTzsQr50rDHEdUM4PsHjYIa6YqGTfw1IG-tMsvMfsQtBUNhIS2zRGPlzCn-SZxk8FtBIxsOtkLOX53IIVvFOKJYEW2w"/>
-</div>
-<div class="p-space-md flex-1 flex flex-col justify-between gap-space-sm bg-surface-container">
-<div class="flex flex-col gap-1">
-<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
-<span class="material-symbols-outlined text-[14px] text-primary">videocam</span>
-<span>يركب مباشرة على الكاميرا</span>
-</div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug line-clamp-1">
-                    TAKSTAR SGC-598 — شوتجن
-                  </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-                    مانع اهتزاز مدمج • فلتر رياح وتضخيم 10dB • يركب مباشرة على هوت شو الكاميرا
-                  </p>
-</div>
-<div class="flex flex-col gap-space-xs pt-1">
-<div class="flex items-center justify-between">
-<span class="font-label-sm text-[11px] text-[#25D366] flex items-center gap-1">
-<span class="w-1.5 h-1.5 rounded-full bg-[#25D366]"></span>
-<span>جاهز للتسليم</span>
-</span>
-<span class="font-label-sm text-label-sm text-primary font-bold">
-                      خصم 40 ₪
-                    </span>
-</div>
-<div class="flex items-baseline justify-between pt-1">
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary font-bold">100 ₪</span>
-<span class="font-label-sm text-label-sm text-outline line-through">140 ₪</span>
-</div>
-</div>
-<div class="grid grid-cols-5 gap-2 mt-1">
-<button class="col-span-4 bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition-colors font-bold shadow-md">
-<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<button class="h-10 px-4 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-[#2563EB] transition-all flex items-center gap-1.5">
 <span>أضف للسلة</span>
 </button>
-<a class="col-span-1 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-lg flex items-center justify-center transition-colors shadow-md" href="https://wa.me/970568234539?text=طلب+مايك+Takstar+شوتجن" target="_blank" title="طلب مباشر عبر واتساب">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
 </div>
 </div>
 </div>
 </div>
-</div>
-<!-- Professional Pagination Section -->
-<div class="mt-space-md bg-surface-container rounded-xl p-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md shadow-md">
-<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
-<span>عرض بالصفحة:</span>
-<button class="px-2.5 py-1 rounded bg-surface-container-highest text-primary font-bold">9</button>
-<button class="px-2.5 py-1 rounded hover:bg-surface-container-highest transition-colors">18</button>
-<button class="px-2.5 py-1 rounded hover:bg-surface-container-highest transition-colors">36</button>
-</div>
-<!-- Page Numbers -->
-<div class="flex items-center gap-1 font-label-md text-label-md">
-<button class="px-3 py-1.5 rounded-lg bg-surface-container-high text-outline hover:text-on-surface flex items-center gap-1 transition-colors opacity-50 cursor-not-allowed">
-<span class="material-symbols-outlined text-[16px]">chevron_right</span>
-<span>السابق</span>
+<!-- Clean Pagination -->
+<div class="mt-12 flex items-center justify-center gap-2">
+<button class="w-10 h-10 rounded-xl border border-[#E2E8F0] bg-white text-[#64748B] hover:border-[#2563EB] hover:text-[#2563EB] transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
 </button>
-<button class="w-9 h-9 rounded-lg bg-primary text-on-primary font-bold flex items-center justify-center shadow-md">1</button>
-<button class="w-9 h-9 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest flex items-center justify-center transition-colors">2</button>
-<button class="w-9 h-9 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest flex items-center justify-center transition-colors">3</button>
-<span class="px-1 text-outline">...</span>
-<button class="px-3 py-1.5 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest flex items-center gap-1 transition-colors">
-<span>التالي</span>
-<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+<button class="w-10 h-10 rounded-xl bg-[#2563EB] text-white text-xs font-bold flex items-center justify-center shadow-md">1</button>
+<button class="w-10 h-10 rounded-xl border border-[#E2E8F0] bg-white text-[#0F172A] text-xs font-bold hover:bg-[#F8FAFC] transition-all flex items-center justify-center">2</button>
+<button class="w-10 h-10 rounded-xl border border-[#E2E8F0] bg-white text-[#0F172A] text-xs font-bold hover:bg-[#F8FAFC] transition-all flex items-center justify-center">3</button>
+<span class="px-2 text-[#64748B]">...</span>
+<button class="w-10 h-10 rounded-xl border border-[#E2E8F0] bg-white text-[#0F172A] text-xs font-bold hover:bg-[#F8FAFC] transition-all flex items-center justify-center">8</button>
+<button class="w-10 h-10 rounded-xl border border-[#E2E8F0] bg-white text-[#64748B] hover:border-[#2563EB] hover:text-[#2563EB] transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
 </button>
 </div>
 </div>
-</main>
-</div>
-<!-- Expert In-Store Consultation Feature Banner -->
-<section class="mt-space-xl mb-space-lg relative bg-surface-container-low rounded-2xl p-space-lg overflow-hidden shadow-2xl">
-<div class="absolute -right-10 -bottom-10 w-64 h-64 bg-primary/10 rounded-full blur-2xl pointer-events-none"></div>
-<div class="flex flex-col lg:flex-row items-center justify-between gap-space-lg relative z-10">
-<div class="flex items-start gap-space-md max-w-3xl">
-<div class="w-14 h-14 rounded-2xl bg-surface-container-highest flex items-center justify-center text-primary shrink-0 shadow-lg">
-<span class="material-symbols-outlined text-[32px]">hearing</span>
-</div>
-<div class="flex flex-col gap-space-xs">
-<span class="text-primary font-label-sm text-label-sm tracking-wide font-bold">خدمة الفحص والتجربة المباشرة</span>
-<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
-                محتار أي مايكروفون تختار لمحتواك أو هاتفك؟
-              </h2>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-                فريقنا الفني في معرض الخليل متواجد يومياً لمساعدتك في اختبار وفحص المايكات على كاميرتك أو هاتفك الخاص قبل الشراء، مع توفير كافة الوصلات والتحويلات للآيفون وسامسونج وكاميرات سوني وكانون ونيكون.
-              </p>
 </div>
 </div>
-<div class="flex flex-col sm:flex-row items-center gap-space-sm shrink-0 w-full lg:w-auto">
-<a class="w-full sm:w-auto bg-[#25D366] hover:bg-[#20ba59] text-white font-label-lg text-label-lg px-space-lg py-3 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg font-bold" href="https://wa.me/970568234539?text=مرحبا،+أريد+استشارة+بخصوص+اختيار+مايكروفون+مناسب" rel="noopener" target="_blank">
-<span class="material-symbols-outlined text-[22px]">chat</span>
-<span>تحدث مع خبير الصوتيات (0568234539)</span>
-</a>
-<div class="w-full sm:w-auto bg-surface-container-high px-space-md py-3 rounded-xl flex items-center justify-center gap-2 text-on-surface font-label-md text-label-md">
-<span class="material-symbols-outlined text-primary text-[20px]">storefront</span>
-<span>زيارة المعرض: واد الهرية</span>
-</div>
-</div>
-</div>
-</section>
-</div>
-</div>
-</div></main><footer class="w-full bg-surface-container-lowest text-on-surface"><div class="max-w-7xl mx-auto px-gutter pt-space-xl pb-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center"><span class="material-symbols-outlined text-primary text-[24px]">photo_camera</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary">الأهرام</span><span class="font-label-sm text-label-sm text-on-surface-variant">للتصوير والموبايل</span></div></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">الوجهة الأولى والأشمل للمصورين وصناع المحتوى وعشاق التقنية في فلسطين. نوفر أحدث الكاميرات السينمائية والاحترافية، عدسات أصلية، ومعدات استوديو بمعايير عالمية.</p><div class="flex items-center gap-space-sm pt-space-xs"><div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary"><span class="material-symbols-outlined text-[18px]">verified</span></div><span class="font-label-sm text-label-sm text-on-surface">وكيل وموزع معتمد لأكبر العلامات التجارية</span></div></div><div class="flex flex-col gap-space-md"><h3 class="font-headline-sm text-headline-sm text-on-surface">أقسام المتجر</h3><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-primary transition-colors" data-path="cameras-and-lenses" href="#">الكاميرات الاحترافية والسينمائية</a><a class="hover:text-primary transition-colors" data-path="cameras-and-lenses" href="#">العدسات والملحقات البصرية</a><a class="hover:text-primary transition-colors" data-path="microphones-and-audio" href="#">الميكروفونات وأجهزة التسجيل الصوتي</a><a class="hover:text-primary transition-colors" data-path="lighting-and-studio" href="#">إضاءات الاستوديو والفيديو المستمر</a><a class="hover:text-primary transition-colors" data-path="tripods-and-gimbals" href="#">أنظمة التثبيت والترايبود وسلايدر</a><a class="hover:text-primary transition-colors" data-path="mobile-gear" href="#">معدات تصوير الموبايل وصناع المحتوى</a></div></div><div class="flex flex-col gap-space-md"><h3 class="font-headline-sm text-headline-sm text-on-surface">معلومات المعرض والتواصل</h3><div class="flex flex-col gap-space-md font-body-sm text-body-sm text-on-surface-variant"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">location_on</span><span>الخليل - واد الهرية - بالقرب من الدوار الرئيسي</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px] shrink-0">call</span><span class="text-right" dir="ltr">+970 56-823-4539 / 0599372826</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px] shrink-0">schedule</span><span>السبت - الخميس: 9:30 صباحاً - 9:00 مساءً</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px] shrink-0">local_shipping</span><span>خدمة الشحن السريع لباب البيت (24-48 ساعة)</span></div></div></div><div class="flex flex-col gap-space-md"><h3 class="font-headline-sm text-headline-sm text-on-surface">ضمان ودفع آمن</h3><div class="flex flex-col gap-space-sm"><div class="bg-surface-container-high p-space-sm rounded-xl"><div class="flex items-center gap-space-xs mb-1"><span class="material-symbols-outlined text-primary text-[18px]">verified_user</span><span class="font-label-md text-label-md text-on-surface">كفالة رسمية معتمدة</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">ضمان حقيقي لكافة المعدات والملحقات ضد العيوب المصنعية.</p></div><div class="bg-surface-container-high p-space-sm rounded-xl"><div class="flex items-center gap-space-xs mb-1"><span class="material-symbols-outlined text-primary text-[18px]">credit_card</span><span class="font-label-md text-label-md text-on-surface">خيارات دفع متعددة</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">الدفع عند الاستلام، بطاقات الائتمان، وتحويلات بنكية مباشرة.</p></div></div></div></div><div class="mt-space-xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-outline"><p>© 2025 شركة الأهرام لمستلزمات التصوير والموبايل. جميع الحقوق محفوظة.</p><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" href="#">سياسة الخصوصية</a><a class="hover:text-on-surface transition-colors" href="#">شروط الضمان والاستبدال</a><a class="hover:text-on-surface transition-colors" href="#">طرق الشحن والاستلام</a></div></div></div></footer></body></html>
+</div></main><footer class="w-full bg-surface-container-low border-t border-outline mt-20"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-16"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-3"><img alt="Al Ahram Photography Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCNgJoafCUg3KcB_X5S_Ex1Nl-iBw7oQIUDXR9CcC4RYWCq-DdgevGwq83OPUTANwL4OuhLo1sH50TyKAXrXGyzXcuq7BZZcHz1F7syz23AGDca0uc2K78KACUDi8D-3HXCA9xX5O3Z-Ig_vCtRp9OhXu4Lh1e6D-YRkMD8ARR7YDQKxRrR9QSh_thMzRrUwYBiXSYf7IleBHhRbX2FMQ3GrvfjWIbC9cwnOzQKxlaR"/><span class="text-base font-bold text-on-surface">الأهرام لمستلزمات التصوير والموبايل</span></div><p class="text-xs leading-relaxed text-on-surface-variant max-w-sm">الوجهة الأولى المعتمدة لعتاد التصوير السينمائي والفوتوغرافي في فلسطين. وكلاء وموزعون لأحدث كاميرات سوني، كانون، مايكروفونات دي جيه آي، وحلول الإضاءة الذكية للمحتوى الاحترافي.</p><div class="pt-2 text-xs text-on-surface-variant space-y-1.5"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-[16px] text-primary shrink-0 mt-0.5">location_on</span><span>الخليل - واد الهرية - مصنع نيروخ - مقابل مسجد صحابة رسول الله</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary shrink-0">call</span><span class="font-medium" dir="ltr">+972 56-823-4539 / +972 59-937-2826</span></div></div></div><div class="space-y-3"><h4 class="text-xs font-bold uppercase tracking-wider text-on-surface">الأقسام</h4><ul class="space-y-2 text-xs text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">كاميرات ميرورليس</a></li><li><a class="hover:text-primary transition-colors" href="#">العدسات والملحقات</a></li><li><a class="hover:text-primary transition-colors" href="#">ميكروفونات صناع المحتوى</a></li><li><a class="hover:text-primary transition-colors" href="#">إضاءات الاستوديو وRGB</a></li><li><a class="hover:text-primary transition-colors" href="#">مانعات الاهتزاز والجمبل</a></li></ul></div><div class="space-y-3"><h4 class="text-xs font-bold uppercase tracking-wider text-on-surface">خدمة الزبائن</h4><ul class="space-y-2 text-xs text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">سياسة التوصيل والاستلام</a></li><li><a class="hover:text-primary transition-colors" href="#">الضمان والصيانة الفنية</a></li><li><a class="hover:text-primary transition-colors" href="#">طرق الدفع والشراء بالتقسيط</a></li><li><a class="hover:text-primary transition-colors" href="#">فروع ومعارض الأهرام</a></li><li><a class="hover:text-primary transition-colors" href="#">طلب عرض سعر للمؤسسات</a></li></ul></div><div class="space-y-4"><h4 class="text-xs font-bold uppercase tracking-wider text-on-surface">وسائل الدفع والتوصيل</h4><div class="p-4 rounded-xl bg-surface border border-outline space-y-2"><p class="text-[11px] text-on-surface-variant leading-normal">دفع نقدي عند الاستلام في كافة مدن الضفة والقدس، أو عبر البطاقات الائتمانية والتحويل البنكي المباشر.</p><div class="flex items-center gap-2 pt-1"><span class="px-2 py-1 rounded bg-surface-container text-[10px] font-bold text-on-surface">₪ شيكل</span><span class="px-2 py-1 rounded bg-surface-container text-[10px] font-bold text-on-surface">Visa / MC</span><span class="px-2 py-1 rounded bg-surface-container text-[10px] font-bold text-on-surface">PalPay</span></div></div></div></div><div class="mt-12 pt-8 border-t border-outline flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-on-surface-variant"><p>© 2025 الأهرام لمستلزمات التصوير والموبايل. جميع الحقوق محفوظة.</p><div class="flex items-center gap-6"><a class="hover:text-on-surface transition-colors" href="#">الشروط والأحكام</a><a class="hover:text-on-surface transition-colors" href="#">سياسة الخصوصية</a></div></div></div></footer></body></html>
