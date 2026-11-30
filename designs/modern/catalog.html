@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>الميكروفونات والصوتيات — الأهرام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tw.js"></script>
+<link rel="stylesheet" href="assets/theme.css"/>
+</head>
+<body class="bg-white font-body text-ink">
+<div id="site-header"></div>
+
+<main class="pt-[156px]">
+  <!-- ============ PAGE HERO ============ -->
+  <section class="px-3 lg:px-5">
+    <div class="relative rounded-[2.25rem] bg-mist overflow-hidden">
+      <div class="absolute -top-32 -start-24 w-96 h-96 rounded-full bg-brand/15 blur-3xl float-y slow"></div>
+      <div class="absolute -bottom-32 end-1/4 w-80 h-80 rounded-full bg-cyanx/15 blur-3xl float-y"></div>
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-12 py-12 lg:py-16 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8">
+          <nav class="flex items-center gap-1.5 text-[13px] text-muted mb-6" data-reveal>
+            <a href="home.html" class="hover:text-brand transition">الرئيسية</a>
+            <span class="material-symbols-outlined text-[16px]">chevron_left</span>
+            <span class="text-ink font-semibold" id="crumb"></span>
+          </nav>
+          <h1 class="split font-display font-black text-4xl lg:text-6xl tracking-tight leading-[1.1]" id="secTitle"></h1>
+          <p class="text-muted mt-5 text-base lg:text-lg max-w-2xl leading-8" data-reveal style="--d:300ms" id="secDesc"></p>
+        </div>
+        <div class="lg:col-span-4 flex lg:justify-end gap-3" data-reveal="left" style="--d:400ms">
+          <div class="rounded-3xl bg-white shadow-soft px-6 py-5 text-center"><p class="num text-3xl font-extrabold text-brand"><span id="statProducts" data-count="0">0</span></p><p class="text-xs text-muted mt-1">منتج</p></div>
+          <div class="rounded-3xl bg-white shadow-soft px-6 py-5 text-center"><p class="num text-3xl font-extrabold"><span id="statBrands" data-count="0">0</span></p><p class="text-xs text-muted mt-1">ماركات</p></div>
+        </div>
+      </div>
+      <!-- sub-category chips -->
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-12 pb-8 flex gap-2 overflow-x-auto no-scrollbar" id="subChips"></div>
+    </div>
+  </section>
+
+  <!-- ============ TOOLBAR ============ -->
+  <div class="sticky top-[0px] z-30 mt-6">
+    <div class="max-w-7xl mx-auto px-5 lg:px-10">
+      <div class="flex flex-wrap items-center gap-3 py-3 bg-white/85 backdrop-blur-xl rounded-2xl" id="toolbar">
+        <button id="openFilters" class="lg:hidden h-11 px-4 rounded-xl border border-line text-sm font-bold inline-flex items-center gap-2 press"><span class="material-symbols-outlined text-[19px]">tune</span>تصفية</button>
+        <p class="text-sm text-muted">عرض <b class="text-ink num" id="countLbl">9</b> منتجات</p>
+        <div class="flex flex-wrap gap-2" id="activePills"></div>
+        <div class="ms-auto flex items-center gap-2">
+          <div class="relative">
+            <select id="sort" class="appearance-none h-11 ps-4 pe-10 rounded-xl bg-mist border border-transparent text-sm font-semibold focus:outline-none focus:border-brand/40 focus:bg-white transition cursor-pointer">
+              <option value="pop">الأكثر مبيعاً</option>
+              <option value="asc">السعر: من الأقل</option>
+              <option value="desc">السعر: من الأعلى</option>
+              <option value="rate">الأعلى تقييماً</option>
+            </select>
+            <span class="material-symbols-outlined absolute end-3 top-1/2 -translate-y-1/2 text-muted pointer-events-none text-[20px]">expand_more</span>
+          </div>
+          <div class="hidden sm:flex p-1 rounded-xl bg-mist" id="viewToggle">
+            <button data-cols="3" class="w-9 h-9 rounded-lg grid place-items-center bg-white shadow-soft text-ink transition"><span class="material-symbols-outlined text-[20px]">grid_view</span></button>
+            <button data-cols="2" class="w-9 h-9 rounded-lg grid place-items-center text-muted transition"><span class="material-symbols-outlined text-[20px]">view_agenda</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ LAYOUT ============ -->
+  <section class="max-w-7xl mx-auto px-5 lg:px-10 pt-4 pb-10 grid lg:grid-cols-12 gap-8">
+    <!-- Filters -->
+    <div id="filterBackdrop" class="fixed inset-0 z-[60] bg-ink/40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-500 lg:hidden"></div>
+    <aside id="filters" class="fixed lg:static inset-y-0 start-0 z-[61] w-[86%] max-w-sm lg:w-auto lg:max-w-none lg:col-span-3 translate-x-full lg:translate-x-0 transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)]">
+      <div class="h-full lg:h-auto overflow-y-auto lg:sticky lg:top-[90px] bg-white lg:bg-mist lg:rounded-3xl p-6 space-y-7">
+        <div class="flex items-center justify-between">
+          <h3 class="font-bold text-lg flex items-center gap-2"><span class="material-symbols-outlined text-brand">tune</span>تصفية النتائج</h3>
+          <button id="clearAll" class="text-xs font-bold text-brand hover:underline">مسح الكل</button>
+          <button id="closeFilters" class="lg:hidden w-9 h-9 rounded-full bg-mist grid place-items-center"><span class="material-symbols-outlined">close</span></button>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold">الماركات</h4>
+          <div class="space-y-1" id="brandList"></div>
+        </div>
+
+        <div class="space-y-4 pt-6 border-t border-line">
+          <div class="flex items-center justify-between">
+            <h4 class="text-sm font-bold">أقصى سعر</h4>
+            <span class="num text-sm font-bold text-brand bg-brand-50 rounded-lg px-2.5 py-1" id="priceLbl">8,000 ₪</span>
+          </div>
+          <input type="range" min="100" max="8000" step="50" value="8000" class="range w-full" id="price"/>
+          <div class="flex justify-between num text-[11px] text-muted"><span>100 ₪</span><span>8,000 ₪</span></div>
+        </div>
+
+        <div class="space-y-3 pt-6 border-t border-line">
+          <h4 class="text-sm font-bold">التقييم</h4>
+          <div class="flex gap-2" id="rateChips">
+            <button data-r="0" class="h-9 px-3 rounded-xl text-xs font-bold bg-ink text-white transition">الكل</button>
+            <button data-r="4.5" class="h-9 px-3 rounded-xl text-xs font-bold bg-white border border-line transition inline-flex items-center gap-1"><span class="material-symbols-outlined icon-fill text-amber-400 text-[15px]">star</span><span class="num">4.5+</span></button>
+            <button data-r="4.8" class="h-9 px-3 rounded-xl text-xs font-bold bg-white border border-line transition inline-flex items-center gap-1"><span class="material-symbols-outlined icon-fill text-amber-400 text-[15px]">star</span><span class="num">4.8+</span></button>
+          </div>
+        </div>
+
+        <label class="flex items-center justify-between pt-6 border-t border-line cursor-pointer">
+          <span><span class="block text-sm font-bold">متوفر في معرض الخليل</span><span class="block text-xs text-muted mt-0.5">استلام فوري من المعرض</span></span>
+          <input type="checkbox" class="switch" checked/>
+        </label>
+
+        <div class="rounded-2xl bg-ink text-white p-5 relative overflow-hidden">
+          <div class="absolute -top-10 -end-10 w-32 h-32 rounded-full bg-brand/40 blur-2xl"></div>
+          <p class="relative font-bold">مش متأكد شو تختار؟</p>
+          <p class="relative text-white/60 text-xs mt-1 leading-5">خبراؤنا يرشحولك الأنسب خلال دقائق.</p>
+          <a href="https://wa.me/972568234539" target="_blank" class="relative mt-4 h-10 rounded-xl bg-wa text-white text-xs font-bold inline-flex items-center gap-2 px-4 press"><span class="material-symbols-outlined text-[18px]">chat</span>اسأل على واتساب</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Grid -->
+    <div class="lg:col-span-9">
+      <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5" id="grid"></div>
+      <div id="soon" class="hidden rounded-3xl bg-mist text-center px-6 py-20" data-reveal>
+        <span class="w-16 h-16 mx-auto rounded-2xl bg-white shadow-soft text-brand grid place-items-center float-y"><span class="material-symbols-outlined text-[32px]">inventory_2</span></span>
+        <p class="font-display font-extrabold text-2xl mt-6">المنتجات قيد الإضافة</p>
+        <p class="text-muted text-sm mt-2 max-w-md mx-auto leading-7">نعمل على إضافة منتجات هذا القسم للمتجر. اسألنا على واتساب عن المتوفر والأسعار، أو زورنا في معرض الخليل.</p>
+        <a href="https://wa.me/972568234539" target="_blank" class="mt-6 h-12 px-6 rounded-2xl bg-wa text-white font-bold inline-flex items-center gap-2 press"><span class="material-symbols-outlined icon-fill">chat</span>اسأل عن المتوفر</a>
+      </div>
+      <div id="empty" class="hidden text-center py-24">
+        <span class="material-symbols-outlined text-6xl text-line float-y">mic_off</span>
+        <p class="font-bold text-lg mt-4">لا توجد نتائج مطابقة</p>
+        <p class="text-muted text-sm mt-1">جرّب تعديل الفلاتر أو رفع السعر الأقصى</p>
+        <button onclick="document.getElementById('clearAll').click()" class="mt-6 h-11 px-6 rounded-xl bg-ink text-white text-sm font-bold press">مسح الفلاتر</button>
+      </div>
+
+      <!-- Pagination -->
+      <div class="mt-14 flex items-center justify-center gap-2" id="pager" data-reveal>
+        <button class="w-11 h-11 rounded-xl border border-line grid place-items-center text-muted hover:border-ink hover:text-ink transition press"><span class="material-symbols-outlined">chevron_right</span></button>
+        <button class="w-11 h-11 rounded-xl bg-ink text-white num font-bold shadow-lift">1</button>
+        <button class="w-11 h-11 rounded-xl hover:bg-mist num font-bold transition press">2</button>
+        <button class="w-11 h-11 rounded-xl hover:bg-mist num font-bold transition press">3</button>
+        <span class="px-1 text-muted">…</span>
+        <button class="w-11 h-11 rounded-xl hover:bg-mist num font-bold transition press">8</button>
+        <button class="w-11 h-11 rounded-xl border border-line grid place-items-center text-muted hover:border-ink hover:text-ink transition press"><span class="material-symbols-outlined">chevron_left</span></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script>
+  const UI = AhramUI, D = UI.data;
+  // which section to show comes from the address: catalog.html#cameras, #audio, #lighting ...
+  const KEY = D.collections[location.hash.slice(1)] ? location.hash.slice(1) : 'audio';
+  const SEC = D.collections[KEY];
+  addEventListener('hashchange', () => location.reload());
+  document.title = SEC.crumb + ' — الأهرام';
+  document.getElementById('crumb').textContent = SEC.crumb;
+  document.getElementById('secTitle').innerHTML = SEC.title.replace(/<em>(.*)<\/em>/, '<span class="text-gradient-brand">$1</span>');
+  document.getElementById('secDesc').textContent = SEC.desc;
+
+  const items = SEC.ids.map(id => D.products.find(p => p.id === id)).filter(Boolean);
+  const brands = [...new Set(items.map(p => p.brand))];
+  const state = { brands: new Set(), max: 8000, rate: 0, sort: 'pop', cols: 3 };
+  document.getElementById('statProducts').dataset.count = items.length;
+  document.getElementById('statBrands').dataset.count = brands.length;
+  if (!items.length) {
+    document.getElementById('soon').classList.remove('hidden');
+    document.getElementById('pager').classList.add('hidden');
+  }
+
+  // sub chips
+  document.getElementById('subChips').innerHTML = SEC.chips
+    .map((t, i) => `<button class="shrink-0 h-10 px-5 rounded-full text-sm font-semibold transition press ${i === 0 ? 'bg-ink text-white' : 'bg-white text-ink hover:bg-ink hover:text-white'}" data-reveal style="--d:${300 + i * 60}ms">${t}</button>`).join('');
+  document.getElementById('subChips').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    document.querySelectorAll('#subChips button').forEach(x => { const on = x === b; x.classList.toggle('bg-ink', on); x.classList.toggle('text-white', on); x.classList.toggle('bg-white', !on); x.classList.toggle('text-ink', !on); });
+  });
+
+  // brand list
+  const bl = document.getElementById('brandList');
+  bl.innerHTML = brands.map(b => `
+    <label class="flex items-center justify-between gap-3 px-2 py-2 -mx-2 rounded-xl hover:bg-white cursor-pointer transition">
+      <span class="flex items-center gap-3"><input type="checkbox" class="chk" value="${b}" ${state.brands.has(b) ? 'checked' : ''}/><span class="text-sm font-medium">${b}</span></span>
+      <span class="num text-[11px] text-muted bg-white rounded-md px-1.5">${items.filter(p => p.brand === b).length}</span>
+    </label>`).join('');
+  bl.addEventListener('change', e => { e.target.checked ? state.brands.add(e.target.value) : state.brands.delete(e.target.value); render(); });
+
+  // price
+  const price = document.getElementById('price'), priceLbl = document.getElementById('priceLbl');
+  const setP = () => { const pct = (price.value - 100) / 7900 * 100; price.style.setProperty('--p', pct + '%'); priceLbl.textContent = UI.fmt(+price.value) + ' ₪'; };
+  price.addEventListener('input', () => { setP(); state.max = +price.value; clearTimeout(price._t); price._t = setTimeout(render, 120); });
+  setP();
+
+  // rating
+  document.querySelectorAll('#rateChips button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#rateChips button').forEach(x => { const on = x === b; x.classList.toggle('bg-ink', on); x.classList.toggle('text-white', on); x.classList.toggle('bg-white', !on); x.classList.toggle('border', !on); });
+    state.rate = +b.dataset.r; render();
+  }));
+
+  document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
+  document.getElementById('clearAll').addEventListener('click', () => {
+    state.brands = new Set(); state.max = 8000; state.rate = 0; price.value = 8000; setP();
+    bl.querySelectorAll('input').forEach(i => i.checked = false);
+    document.querySelector('#rateChips button').click();
+  });
+
+  // view toggle
+  document.querySelectorAll('#viewToggle button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#viewToggle button').forEach(x => { const on = x === b; x.classList.toggle('bg-white', on); x.classList.toggle('shadow-soft', on); x.classList.toggle('text-ink', on); x.classList.toggle('text-muted', !on); });
+    const g = document.getElementById('grid'); g.classList.toggle('xl:grid-cols-3', b.dataset.cols === '3'); render();
+  }));
+
+  // mobile drawer
+  const drawer = document.getElementById('filters'), bd = document.getElementById('filterBackdrop');
+  const toggleDrawer = on => { drawer.classList.toggle('translate-x-full', !on); bd.classList.toggle('opacity-0', !on); bd.classList.toggle('pointer-events-none', !on); };
+  document.getElementById('openFilters').onclick = () => toggleDrawer(true);
+  document.getElementById('closeFilters').onclick = bd.onclick = () => toggleDrawer(false);
+
+  function pills() {
+    const out = [...state.brands].map(b => `<button data-rm="${b}" class="enter h-8 ps-3 pe-2 rounded-full bg-brand-50 text-brand-700 text-xs font-bold inline-flex items-center gap-1 hover:bg-brand hover:text-white transition">${b}<span class="material-symbols-outlined text-[15px]">close</span></button>`);
+    if (state.max < 8000) out.push(`<span class="enter h-8 px-3 rounded-full bg-mist text-xs font-bold inline-flex items-center num">≤ ${UI.fmt(state.max)} ₪</span>`);
+    document.getElementById('activePills').innerHTML = out.join('');
+  }
+  document.getElementById('activePills').addEventListener('click', e => {
+    const b = e.target.closest('[data-rm]'); if (!b) return;
+    state.brands.delete(b.dataset.rm); bl.querySelector(`input[value="${b.dataset.rm}"]`).checked = false; render();
+  });
+
+  let first = true;
+  function render() {
+    let list = items.filter(p => (!state.brands.size || state.brands.has(p.brand)) && p.price <= state.max && p.rating >= state.rate);
+    // "price on request" items (price null) go last in both price sorts
+    if (state.sort === 'asc') list.sort((a, b) => (a.price ?? Infinity) - (b.price ?? Infinity));
+    if (state.sort === 'desc') list.sort((a, b) => (b.price ?? -1) - (a.price ?? -1));
+    if (state.sort === 'rate') list.sort((a, b) => b.rating - a.rating);
+    const g = document.getElementById('grid');
+    // brief shimmer skeleton, then content
+    if (!first) {
+      g.innerHTML = Array.from({ length: Math.min(list.length || 3, 6) }, () => `<div class="rounded-3xl border border-line p-3"><div class="shimmer aspect-[4/3.4] rounded-2xl bg-mist"></div><div class="shimmer h-4 w-1/3 rounded bg-mist mt-4"></div><div class="shimmer h-5 w-2/3 rounded bg-mist mt-3"></div><div class="shimmer h-11 rounded-2xl bg-mist mt-6"></div></div>`).join('');
+    }
+    setTimeout(() => {
+      g.innerHTML = list.map((p, i) => UI.card(p, i, { enter: !first })).join('');
+      if (first) UI.observeReveal(g);
+      UI.tilt(g); first = false;
+    }, first ? 0 : 320);
+    document.getElementById('empty').classList.toggle('hidden', list.length > 0 || !items.length);
+    const c = document.getElementById('countLbl'); c.textContent = list.length; c.classList.remove('bump'); void c.offsetWidth; c.classList.add('bump');
+    pills();
+  }
+  render();
+  UI.init({ active: KEY });
+</script>
+</body>
+</html>

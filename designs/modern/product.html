@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>DJI Mic 3 — الأهرام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tw.js"></script>
+<link rel="stylesheet" href="assets/theme.css"/>
+</head>
+<body class="bg-white font-body text-ink">
+<div id="site-header"></div>
+
+<main class="pt-[156px]">
+  <div class="max-w-7xl mx-auto px-5 lg:px-10 pt-6 pb-4">
+    <nav class="flex items-center gap-1.5 text-[13px] text-muted" data-reveal>
+      <a href="home.html" class="hover:text-brand transition">الرئيسية</a><span class="material-symbols-outlined text-[16px]">chevron_left</span>
+      <a href="catalog.html" class="hover:text-brand transition">الميكروفونات والصوتيات</a><span class="material-symbols-outlined text-[16px]">chevron_left</span>
+      <span class="text-ink font-semibold font-latin">DJI Mic 3</span>
+    </nav>
+  </div>
+
+  <!-- ============ SHOWCASE ============ -->
+  <section class="max-w-7xl mx-auto px-5 lg:px-10 pb-20 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+    <!-- Gallery -->
+    <div class="lg:col-span-7 lg:sticky lg:top-[100px] flex flex-col-reverse lg:flex-row gap-4" data-fly-from>
+      <div class="flex lg:flex-col gap-3 overflow-x-auto no-scrollbar" id="thumbs"></div>
+      <div class="relative flex-1 aspect-[4/3.5] rounded-[2rem] bg-mist overflow-hidden cursor-zoom-in" id="stage" data-reveal="scale">
+        <img id="mainImg" alt="DJI Mic 3" class="xfade w-full h-full object-cover transition-transform duration-500 ease-out"/>
+        <div class="absolute top-5 start-5 flex gap-2">
+          <span class="h-8 px-3 rounded-full bg-white/90 backdrop-blur text-xs font-bold inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-500 pulse-dot text-emerald-500"></span>جديد 2026</span>
+          <span class="h-8 px-3 rounded-full bg-rose-500 text-white text-xs font-bold inline-flex items-center num" dir="ltr">-11%</span>
+        </div>
+        <div class="absolute bottom-5 inset-x-5 flex items-center justify-between">
+          <span class="h-9 px-3 rounded-full bg-ink/70 backdrop-blur text-white text-xs font-semibold inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[17px]">zoom_in</span>مرّر للتكبير</span>
+          <div class="flex gap-2">
+            <button id="prevImg" class="w-10 h-10 rounded-full bg-white/90 backdrop-blur grid place-items-center hover:bg-white press"><span class="material-symbols-outlined">chevron_right</span></button>
+            <button id="nextImg" class="w-10 h-10 rounded-full bg-white/90 backdrop-blur grid place-items-center hover:bg-white press"><span class="material-symbols-outlined">chevron_left</span></button>
+          </div>
+        </div>
+        <div class="absolute top-0 inset-x-0 h-1 flex gap-1 p-0" id="progress"></div>
+      </div>
+    </div>
+
+    <!-- Purchase panel -->
+    <div class="lg:col-span-5 space-y-6">
+      <div class="flex items-center justify-between" data-reveal>
+        <span class="font-latin text-xs font-bold tracking-[.2em] text-brand bg-brand-50 rounded-full px-3 py-1.5">DJI AUDIO</span>
+        <span class="text-emerald-600 text-[13px] font-semibold inline-flex items-center gap-1.5"><span class="material-symbols-outlined icon-fill text-[18px]">check_circle</span>متوفر — تسليم فوري</span>
+      </div>
+      <h1 class="split font-display font-black text-3xl lg:text-[42px] leading-[1.15] tracking-tight"><bdi dir="ltr" class="inline-block whitespace-nowrap font-latin">DJI Mic 3</bdi> — نظام ميكروفون لاسلكي احترافي</h1>
+      <div class="flex items-center gap-3 text-sm" data-reveal style="--d:250ms">
+        <div class="flex text-amber-400"><span class="material-symbols-outlined icon-fill text-[18px]">star</span><span class="material-symbols-outlined icon-fill text-[18px]">star</span><span class="material-symbols-outlined icon-fill text-[18px]">star</span><span class="material-symbols-outlined icon-fill text-[18px]">star</span><span class="material-symbols-outlined icon-fill text-[18px]">star</span></div>
+        <b class="num">4.9</b><a href="#tabs" class="text-muted underline underline-offset-4 hover:text-brand">48 تقييم معتمد</a>
+      </div>
+
+      <div class="rounded-3xl bg-mist p-5 flex items-end justify-between" data-reveal style="--d:300ms">
+        <div>
+          <p class="text-xs text-muted">السعر الشامل</p>
+          <p class="mt-1"><span class="num text-5xl font-extrabold tracking-tight" data-count="1200">0</span> <span class="text-xl font-bold text-brand">₪</span></p>
+        </div>
+        <div class="text-end">
+          <p class="num text-sm text-muted line-through">1,350 ₪</p>
+          <p class="text-xs font-bold text-emerald-600 bg-emerald-50 rounded-lg px-2 py-1 mt-1">وفّر <span class="num">150 ₪</span></p>
+        </div>
+      </div>
+
+      <!-- Variant -->
+      <div data-reveal style="--d:350ms">
+        <p class="text-sm font-bold mb-3">اختر الباقة</p>
+        <div class="grid grid-cols-2 gap-3" id="variants">
+          <button class="relative text-start rounded-2xl border-2 border-brand bg-brand-50/50 p-4 transition press" data-v="0">
+            <span class="material-symbols-outlined icon-fill text-brand absolute top-3 end-3 text-[20px] transition">check_circle</span>
+            <span class="block text-sm font-bold">2 مرسل + مستقبل</span><span class="block num text-xs text-muted mt-1">1,200 ₪</span>
+          </button>
+          <button class="relative text-start rounded-2xl border-2 border-line p-4 hover:border-ink/30 transition press" data-v="1">
+            <span class="material-symbols-outlined icon-fill text-brand absolute top-3 end-3 text-[20px] transition scale-0">check_circle</span>
+            <span class="block text-sm font-bold">1 مرسل + مستقبل</span><span class="block num text-xs text-muted mt-1">850 ₪</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Highlights -->
+      <ul class="space-y-3" data-reveal style="--d:400ms">
+        <li class="flex gap-3 text-sm"><span class="w-9 h-9 shrink-0 rounded-xl bg-brand-50 text-brand grid place-items-center"><span class="material-symbols-outlined text-[19px]">graphic_eq</span></span><span class="text-muted leading-6"><b class="text-ink">تسجيل داخلي 32-bit Float</b> — حماية كاملة ضد التشويش والارتفاع المفاجئ للصوت.</span></li>
+        <li class="flex gap-3 text-sm"><span class="w-9 h-9 shrink-0 rounded-xl bg-brand-50 text-brand grid place-items-center"><span class="material-symbols-outlined text-[19px]">settings_input_antenna</span></span><span class="text-muted leading-6"><b class="text-ink">مدى حتى 250 متر</b> — اتصال ثابت بدون تقطيع.</span></li>
+        <li class="flex gap-3 text-sm"><span class="w-9 h-9 shrink-0 rounded-xl bg-brand-50 text-brand grid place-items-center"><span class="material-symbols-outlined text-[19px]">noise_control_off</span></span><span class="text-muted leading-6"><b class="text-ink">عزل ضوضاء ذكي ENC</b> — صوت نقي في الأماكن المزدحمة.</span></li>
+        <li class="flex gap-3 text-sm"><span class="w-9 h-9 shrink-0 rounded-xl bg-brand-50 text-brand grid place-items-center"><span class="material-symbols-outlined text-[19px]">battery_charging_full</span></span><span class="text-muted leading-6"><b class="text-ink">بطارية حتى 24 ساعة</b> مع علبة الشحن المحمولة.</span></li>
+      </ul>
+
+      <!-- Actions -->
+      <div class="space-y-3 pt-2" id="mainCta" data-reveal style="--d:450ms">
+        <div class="flex gap-3">
+          <div class="flex items-center rounded-2xl bg-mist p-1">
+            <button class="qty w-11 h-11 rounded-xl hover:bg-white grid place-items-center press" data-d="1"><span class="material-symbols-outlined">add</span></button>
+            <span id="qty" class="w-10 text-center num font-bold text-lg">1</span>
+            <button class="qty w-11 h-11 rounded-xl hover:bg-white grid place-items-center press" data-d="-1"><span class="material-symbols-outlined">remove</span></button>
+          </div>
+          <button data-add="dji-mic-3" data-qty="1" id="addBtn" class="flex-1 h-[52px] rounded-2xl bg-ink text-white font-bold inline-flex items-center justify-center gap-2 hover:bg-brand transition-colors shadow-lift btn-shine press">
+            <span class="material-symbols-outlined">shopping_bag</span><span>أضف إلى السلة</span>
+          </button>
+          <button data-fav class="w-[52px] h-[52px] rounded-2xl border border-line grid place-items-center hover:border-rose-300 transition press"><span class="material-symbols-outlined">favorite</span></button>
+        </div>
+        <a href="https://wa.me/972568234539" target="_blank" class="w-full h-[52px] rounded-2xl bg-wa text-white font-bold inline-flex items-center justify-center gap-2 hover:bg-emerald-700 transition btn-shine press">
+          <span class="material-symbols-outlined icon-fill">chat</span> اطلب مباشرة عبر واتساب
+        </a>
+      </div>
+
+      <!-- Delivery -->
+      <div class="rounded-3xl border border-line divide-y divide-line" data-reveal style="--d:500ms">
+        <div class="flex gap-4 p-5"><span class="material-symbols-outlined text-brand">local_shipping</span><div><p class="text-sm font-bold">توصيل لكافة مناطق الضفة والقدس</p><p class="text-xs text-muted mt-1">خلال 1-2 أيام عمل — الدفع عند الاستلام متاح</p></div></div>
+        <div class="flex gap-4 p-5"><span class="material-symbols-outlined text-brand">storefront</span><div><p class="text-sm font-bold">معرض الخليل — واد الهرية</p><p class="text-xs text-muted mt-1">متاح للمعاينة والاستلام الفوري من المعرض</p></div></div>
+        <div class="flex gap-4 p-5"><span class="material-symbols-outlined text-brand">shield</span><div><p class="text-sm font-bold">ضمان وكيل معتمد لمدة سنة</p><p class="text-xs text-muted mt-1">صيانة فنية واستبدال خلال 7 أيام</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TABS ============ -->
+  <section class="bg-mist py-20" id="tabs">
+    <div class="max-w-7xl mx-auto px-5 lg:px-10">
+      <div class="relative inline-flex p-1 rounded-full bg-white shadow-soft mb-12" id="tabBar" data-reveal>
+        <span class="tabs-ind"></span>
+        <button data-t="specs" class="relative z-10 h-11 px-6 rounded-full text-sm font-bold text-white transition-colors">المواصفات التقنية</button>
+        <button data-t="box" class="relative z-10 h-11 px-6 rounded-full text-sm font-bold text-muted transition-colors">محتويات العلبة</button>
+        <button data-t="ship" class="relative z-10 h-11 px-6 rounded-full text-sm font-bold text-muted transition-colors">التوصيل والضمان</button>
+      </div>
+
+      <div data-panel="specs" class="grid md:grid-cols-2 gap-x-14 max-w-5xl">
+        <div class="flex justify-between gap-6 py-4 border-b border-line text-sm" data-reveal><span class="text-muted">نوع النظام</span><b class="text-end">2 مرسل + 1 مستقبل</b></div>
+        <div class="flex justify-between gap-6 py-4 border-b border-line text-sm" data-reveal style="--d:60ms"><span class="text-muted">نطاق الإرسال</span><b class="num">حتى 250 متر</b></div>
+        <div class="flex justify-between gap-6 py-4 border-b border-line text-sm" data-reveal style="--d:120ms"><span class="text-muted">التسجيل الداخلي</span><b class="font-latin">32-bit Float</b></div>
+        <div class="flex justify-between gap-6 py-4 border-b border-line text-sm" data-reveal style="--d:180ms"><span class="text-muted">عمر البطارية</span><b>8 ساعات (24 مع العلبة)</b></div>
+        <div class="flex justify-between gap-6 py-4 border-b border-line text-sm" data-reveal style="--d:240ms"><span class="text-muted">نوع التوصيل</span><b class="font-latin">Lightning · USB-C · 3.5mm</b></div>
+        <div class="flex justify-between gap-6 py-4 border-b border-line text-sm" data-reveal style="--d:300ms"><span class="text-muted">الوزن</span><b>مرسل 30غ / مستقبل 24غ</b></div>
+      </div>
+      <div data-panel="box" class="hidden grid sm:grid-cols-3 lg:grid-cols-6 gap-4 max-w-5xl">
+        <script>document.write(['مرسل × 2','مستقبل × 1','علبة شحن','واقي رياح × 2','كابل USB-C','حقيبة حمل'].map((t,i)=>`<div class="enter rounded-2xl bg-white p-5 text-center text-sm font-bold" style="--d:${i*60}ms"><span class="material-symbols-outlined text-brand text-[28px] block mb-2">${['mic','settings_remote','battery_charging_full','air','cable','work'][i]}</span>${t}</div>`).join(''))</script>
+      </div>
+      <div data-panel="ship" class="hidden max-w-3xl space-y-4 text-sm text-muted leading-7">
+        <p class="enter"><b class="text-ink">التوصيل:</b> لجميع مدن الضفة الغربية والقدس خلال 24-48 ساعة، مع إمكانية الدفع نقداً عند الاستلام.</p>
+        <p class="enter" style="--d:80ms"><b class="text-ink">الضمان:</b> سنة كاملة ضمان وكيل معتمد يشمل الصيانة الفنية، واستبدال خلال 7 أيام في حال وجود عيب مصنعي.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RELATED ============ -->
+  <section class="max-w-7xl mx-auto px-5 lg:px-10 py-20">
+    <div class="flex items-end justify-between mb-10">
+      <div>
+        <p class="text-brand font-bold text-sm mb-2" data-reveal>قارن واختر</p>
+        <h2 class="split font-display font-black text-3xl lg:text-4xl tracking-tight">منتجات بديلة ومقترحة</h2>
+      </div>
+      <div class="hidden sm:flex gap-2" data-reveal>
+        <button class="w-11 h-11 rounded-full border border-line grid place-items-center hover:bg-ink hover:text-white transition press" onclick="rel.scrollBy({left: 320, behavior:'smooth'})"><span class="material-symbols-outlined">chevron_right</span></button>
+        <button class="w-11 h-11 rounded-full border border-line grid place-items-center hover:bg-ink hover:text-white transition press" onclick="rel.scrollBy({left: -320, behavior:'smooth'})"><span class="material-symbols-outlined">chevron_left</span></button>
+      </div>
+    </div>
+    <div id="rel" class="flex gap-5 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-6 -mx-5 px-5"></div>
+  </section>
+</main>
+
+<!-- Sticky buy bar -->
+<div id="buyBar" class="fixed bottom-0 inset-x-0 z-40 translate-y-full transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)]">
+  <div class="max-w-4xl mx-auto mb-4 mx-4 lg:mx-auto rounded-3xl bg-white/90 backdrop-blur-xl border border-line shadow-lift p-3 flex items-center gap-4" data-fly-from>
+    <img id="barImg" class="w-14 h-14 rounded-2xl object-cover" alt=""/>
+    <div class="flex-1 min-w-0"><p class="font-bold text-sm truncate font-latin">DJI Mic 3</p><p class="num text-brand font-extrabold">1,200 ₪</p></div>
+    <a href="https://wa.me/972568234539" target="_blank" class="hidden sm:inline-flex h-12 px-4 rounded-2xl bg-emerald-50 text-wa items-center gap-2 text-sm font-bold"><span class="material-symbols-outlined">chat</span>واتساب</a>
+    <button data-add="dji-mic-3" class="h-12 px-6 rounded-2xl bg-ink text-white text-sm font-bold inline-flex items-center gap-2 hover:bg-brand transition btn-shine press"><span class="material-symbols-outlined">shopping_bag</span><span>أضف للسلة</span></button>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script>
+  const UI = AhramUI, D = UI.data, G = D.gallery;
+  const main = document.getElementById('mainImg'), stage = document.getElementById('stage');
+  let cur = 0, timer;
+  main.src = G[0]; document.getElementById('barImg').src = G[0];
+
+  // thumbnails + progress
+  const thumbs = document.getElementById('thumbs');
+  thumbs.innerHTML = G.map((src, i) => `<button data-i="${i}" class="shrink-0 w-20 h-20 lg:w-[88px] lg:h-[88px] rounded-2xl overflow-hidden bg-mist border-2 transition-all duration-300 press ${i ? 'border-transparent opacity-60 hover:opacity-100' : 'border-brand'}" data-reveal style="--d:${i * 70}ms"><img src="${src}" class="w-full h-full object-cover" alt=""/></button>`).join('');
+  const prog = document.getElementById('progress');
+  prog.innerHTML = G.map(() => `<span class="flex-1 bg-white/30 overflow-hidden"><i class="block h-full bg-white origin-right scale-x-0"></i></span>`).join('');
+
+  function go(i) {
+    cur = (i + G.length) % G.length;
+    if (main.getAttribute('src') !== G[cur]) {
+      main.classList.add('swap');
+      setTimeout(() => { main.onload = () => main.classList.remove('swap'); main.src = G[cur]; if (main.complete) main.classList.remove('swap'); }, 220);
+    }
+    thumbs.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('border-brand', k === cur); b.classList.toggle('border-transparent', k !== cur); b.classList.toggle('opacity-60', k !== cur); });
+    prog.querySelectorAll('i').forEach((bar, k) => { bar.style.transition = 'none'; bar.style.transform = `scaleX(${k < cur ? 1 : 0})`; });
+    const bar = prog.querySelectorAll('i')[cur];
+    requestAnimationFrame(() => requestAnimationFrame(() => { bar.style.transition = 'transform 5s linear'; bar.style.transform = 'scaleX(1)'; }));
+    clearTimeout(timer); timer = setTimeout(() => go(cur + 1), 5000);
+  }
+  thumbs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(+b.dataset.i); });
+  document.getElementById('nextImg').onclick = e => { e.stopPropagation(); go(cur + 1); };
+  document.getElementById('prevImg').onclick = e => { e.stopPropagation(); go(cur - 1); };
+  go(0);
+
+  // hover zoom
+  stage.addEventListener('pointermove', e => { const r = stage.getBoundingClientRect(); main.style.transformOrigin = `${(e.clientX - r.left) / r.width * 100}% ${(e.clientY - r.top) / r.height * 100}%`; main.style.transform = 'scale(1.8)'; clearTimeout(timer); });
+  stage.addEventListener('pointerleave', () => { main.style.transform = ''; timer = setTimeout(() => go(cur + 1), 2500); });
+
+  // variants
+  const vs = document.querySelectorAll('#variants button');
+  vs.forEach(v => v.addEventListener('click', () => vs.forEach(x => { const on = x === v; x.classList.toggle('border-brand', on); x.classList.toggle('bg-brand-50/50', on); x.classList.toggle('border-line', !on); x.querySelector('.material-symbols-outlined').classList.toggle('scale-0', !on); })));
+
+  // qty
+  let q = 1; const qEl = document.getElementById('qty'), addBtn = document.getElementById('addBtn');
+  document.querySelectorAll('.qty').forEach(b => b.addEventListener('click', () => { q = Math.max(1, Math.min(9, q + +b.dataset.d)); qEl.textContent = q; addBtn.dataset.qty = q; qEl.classList.remove('bump'); void qEl.offsetWidth; qEl.classList.add('bump'); }));
+
+  // tabs with sliding indicator
+  const bar = document.getElementById('tabBar'), ind = bar.querySelector('.tabs-ind');
+  const move = b => { ind.style.width = b.offsetWidth + 'px'; ind.style.insetInlineStart = (bar.getBoundingClientRect().right - b.getBoundingClientRect().right) + 'px'; };
+  bar.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    bar.querySelectorAll('button').forEach(x => { x.classList.toggle('text-white', x === b); x.classList.toggle('text-muted', x !== b); });
+    move(b);
+    document.querySelectorAll('[data-panel]').forEach(p => {
+      const on = p.dataset.panel === b.dataset.t; p.classList.toggle('hidden', !on);
+      if (on) p.querySelectorAll('.enter, [data-reveal]').forEach(el => { el.classList.add('in'); el.style.animation = 'none'; void el.offsetWidth; el.style.animation = ''; });
+    });
+  }));
+  requestAnimationFrame(() => move(bar.querySelector('button')));
+
+  // related
+  const rel = document.getElementById('rel');
+  rel.innerHTML = D.products.filter(p => p.cat === 'audio' && p.id !== 'dji-mic-3').map((p, i) => `<div class="snap-start shrink-0 w-[280px]">${UI.card(p, i)}</div>`).join('');
+
+  // sticky bar when main CTA leaves viewport
+  const buyBar = document.getElementById('buyBar');
+  new IntersectionObserver(([e]) => buyBar.classList.toggle('translate-y-full', e.isIntersecting || e.boundingClientRect.top > 0)).observe(document.getElementById('mainCta'));
+
+  UI.init({ active: 'audio' });
+</script>
+</body>
+</html>

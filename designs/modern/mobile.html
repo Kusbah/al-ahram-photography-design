@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<title>الأهرام — موبايل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tw.js"></script>
+<link rel="stylesheet" href="assets/theme.css"/>
+<style>
+  .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+  .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .story-ring { background: conic-gradient(from var(--a, 0deg), #93722A, #E6C77A, #634B1C, #93722A); animation: spinA 4s linear infinite; }
+  .slides { scroll-snap-type: x mandatory; }
+  .slides > * { scroll-snap-align: center; }
+</style>
+</head>
+<body class="bg-white font-body text-ink max-w-md mx-auto min-h-screen relative">
+
+<!-- Header -->
+<header id="mHeader" class="sticky top-0 z-40 pt-safe bg-white/85 backdrop-blur-xl transition-shadow duration-300">
+  <div class="h-16 px-5 flex items-center justify-between">
+    <div class="flex items-center gap-2.5">
+      <img src="assets/logo.jpg" alt="شعار الأهرام" class="w-11 h-11 rounded-full object-cover ring-2 ring-line"/>
+      <div class="leading-tight"><p class="text-[11px] text-muted">أهلاً بك 👋</p><p class="font-display font-extrabold text-[17px]">الأهرام</p></div>
+    </div>
+    <div class="flex items-center gap-2">
+      <button class="relative w-11 h-11 rounded-2xl bg-mist grid place-items-center press"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 end-3 w-2 h-2 rounded-full bg-rose-500 ring-2 ring-mist"></span></button>
+      <button class="relative w-11 h-11 rounded-2xl bg-ink text-white grid place-items-center press" data-cart-target>
+        <span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+        <span data-cart-count class="absolute -top-1 -start-1 min-w-[20px] h-5 px-1 rounded-full bg-brand ring-2 ring-white text-[11px] font-bold num grid place-items-center">2</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="pb-32">
+  <!-- Search -->
+  <div class="px-5 pt-2" data-reveal>
+    <label class="flex items-center gap-3 h-14 px-4 rounded-2xl bg-mist focus-within:bg-white focus-within:ring-4 focus-within:ring-brand/10 focus-within:shadow-soft transition">
+      <span class="material-symbols-outlined text-muted">search</span>
+      <input class="flex-1 bg-transparent text-sm placeholder:text-muted focus:outline-none" placeholder="ابحث عن كاميرا، مايك، إضاءة..."/>
+      <span class="w-9 h-9 rounded-xl bg-ink text-white grid place-items-center"><span class="material-symbols-outlined text-[19px]">tune</span></span>
+    </label>
+  </div>
+
+  <!-- Story-style categories -->
+  <div class="mt-5 flex gap-4 overflow-x-auto no-scrollbar px-5" id="stories"></div>
+
+  <!-- Hero carousel -->
+  <section class="mt-6">
+    <div class="slides flex gap-3 overflow-x-auto no-scrollbar px-5" id="slides">
+      <!-- slide 1 -->
+      <article class="relative shrink-0 w-full h-[360px] rounded-[2rem] overflow-hidden bg-ink text-white noise">
+        <div class="aurora opacity-70"><i></i><i></i></div>
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrSyTZr8MxE0efjOj0rx49eJ0qeFUdiw1ppFo9mu4f_XdhUskp7m2l03e3CHyft8M0XL6kY0ZgmaQBqW2Jz_d9L7JVozhEoWu8NpHNCIoipy0PT4e2OE5esmiqFdtCTtUEt5X4IVOb9_K0s1dzSP3Cs4Ohz4RkaweAUHQSJi1hRMSh18xuR6mC4eWDP1DF2z51Em7IXzHBemWmqUx6C9GlbcM71pBmjJJ816V699pjxn6U0nJ7yFspFTj2w2CKbA" class="absolute inset-x-0 bottom-0 h-[62%] w-full object-cover [mask-image:linear-gradient(to_top,#000_60%,transparent)]" alt=""/>
+        <div class="relative p-6">
+          <span class="text-[11px] font-bold bg-white/15 backdrop-blur rounded-full px-3 py-1">+ مايك لاسلكي هدية 🎁</span>
+          <h2 class="font-latin font-extrabold text-3xl mt-4 tracking-tight">Canon EOS R6 II</h2>
+          <p class="text-white/60 text-sm mt-1">أداء سينمائي · 40 إطار/ث</p>
+        </div>
+        <div class="absolute bottom-5 inset-x-5 flex items-center justify-between">
+          <div class="bg-white/10 backdrop-blur-xl border border-white/15 rounded-2xl px-4 py-2"><p class="text-[10px] text-white/60">السعر</p><p class="num font-extrabold text-lg">7,500 ₪</p></div>
+          <a href="product.html" class="h-12 px-5 rounded-2xl bg-white text-ink font-bold text-sm inline-flex items-center gap-2 press">تسوق <span class="material-symbols-outlined text-[18px]">arrow_back</span></a>
+        </div>
+      </article>
+      <!-- slide 2 -->
+      <article class="relative shrink-0 w-full h-[360px] rounded-[2rem] overflow-hidden bg-gradient-to-br from-brand-400 via-brand to-brand-700 text-white">
+        <span class="absolute -bottom-20 -start-20 w-64 h-64 rounded-full bg-white/10 float-y"></span>
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeBGXuW9nTKILGLquoTdYqdlqo33-ic6Muue4DTcOfySYGos1NRil3DZgpPbWoLoye-uYsa_S27G_m0MtBQWUuSyOFwrloQYxdau67Tcgji23EAle3rdQCEWIP8202tyE7-4OQZP4h3A1ub356jAeLDQzf0kCnPzI1LmThPOFHvFy3_rUzjnEmFV8M1322Oz594FpJfZagYntSsi5fYc1ayUjMje_MfRgbLS5aJRReroSqqyQXqC_aoexXhUIo5A" class="absolute bottom-6 end-5 w-44 h-44 rounded-3xl object-cover shadow-lift rotate-6 float-y" alt=""/>
+        <div class="relative p-6">
+          <span class="text-[11px] font-bold bg-white/20 rounded-full px-3 py-1">وصل حديثاً</span>
+          <h2 class="font-latin font-extrabold text-3xl mt-4">DJI Mic 3</h2>
+          <p class="text-white/75 text-sm mt-1 max-w-[60%]">صوت نقي 32-bit ومدى 250 متر</p>
+          <p class="num font-extrabold text-2xl mt-6">1,200 ₪</p>
+        </div>
+      </article>
+      <!-- slide 3 -->
+      <article class="relative shrink-0 w-full h-[360px] rounded-[2rem] overflow-hidden bg-emerald-500 text-white p-6 flex flex-col justify-between">
+        <span class="absolute -top-16 -end-16 w-56 h-56 rounded-full bg-white/15 float-y slow"></span>
+        <div class="relative">
+          <span class="text-[11px] font-bold bg-white/20 rounded-full px-3 py-1">باقات صناع المحتوى</span>
+          <h2 class="font-display font-black text-3xl mt-4 leading-tight">إضاءة + مايك + ترايبود<br/>بسعر واحد</h2>
+        </div>
+        <a href="catalog.html" class="relative self-start h-12 px-5 rounded-2xl bg-white text-emerald-700 font-bold text-sm inline-flex items-center gap-2 press">اكتشف الباقات <span class="material-symbols-outlined text-[18px]">arrow_back</span></a>
+      </article>
+    </div>
+    <div class="flex justify-center gap-1.5 mt-4" id="dots"></div>
+  </section>
+
+  <!-- Delivery strip -->
+  <div class="mx-5 mt-6 rounded-2xl bg-brand-50 p-4 flex items-center gap-3" data-reveal>
+    <span class="w-11 h-11 rounded-xl bg-white grid place-items-center text-brand shadow-soft"><span class="material-symbols-outlined">local_shipping</span></span>
+    <div class="flex-1"><p class="text-sm font-bold text-brand-700">توصيل سريع للضفة والقدس</p><p class="text-xs text-muted mt-0.5">خلال 24-48 ساعة · الدفع عند الاستلام</p></div>
+    <span class="material-symbols-outlined text-brand">chevron_left</span>
+  </div>
+
+  <!-- Products -->
+  <section class="px-5 mt-8">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="font-display font-extrabold text-xl" data-reveal>الأكثر طلباً 🔥</h3>
+      <a href="catalog.html" class="text-sm font-bold text-brand" data-reveal>عرض الكل</a>
+    </div>
+    <div class="flex gap-2 overflow-x-auto no-scrollbar -mx-5 px-5 mb-5" id="chips"></div>
+    <div class="grid grid-cols-2 gap-3" id="mGrid"></div>
+  </section>
+</main>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/972568234539" target="_blank" class="wa-ring fixed bottom-28 z-30 w-14 h-14 rounded-full bg-wa text-white grid place-items-center shadow-lift press isolate" style="inset-inline-end:max(20px, calc(50% - 224px + 20px))">
+  <span class="material-symbols-outlined icon-fill text-[26px]">chat</span>
+</a>
+
+<!-- Bottom nav -->
+<nav class="fixed bottom-0 inset-x-0 z-40 pb-safe max-w-md mx-auto">
+  <div class="m-3 rounded-[1.75rem] bg-ink/95 backdrop-blur-xl shadow-lift p-2 relative">
+    <span id="navInd" class="absolute top-2 bottom-2 rounded-[1.25rem] bg-white/10 transition-all duration-500 ease-[cubic-bezier(.34,1.56,.64,1)]"></span>
+    <div class="relative grid grid-cols-5" id="nav">
+      <button class="h-14 flex flex-col items-center justify-center gap-0.5 text-white"><span class="material-symbols-outlined icon-fill">home</span><span class="text-[10px] font-semibold">الرئيسية</span></button>
+      <button class="h-14 flex flex-col items-center justify-center gap-0.5 text-white/50"><span class="material-symbols-outlined">category</span><span class="text-[10px] font-semibold">الأقسام</span></button>
+      <button class="h-14 flex flex-col items-center justify-center gap-0.5 text-white/50"><span class="material-symbols-outlined">local_offer</span><span class="text-[10px] font-semibold">العروض</span></button>
+      <button class="h-14 flex flex-col items-center justify-center gap-0.5 text-white/50"><span class="material-symbols-outlined">favorite</span><span class="text-[10px] font-semibold">المفضلة</span></button>
+      <button class="h-14 flex flex-col items-center justify-center gap-0.5 text-white/50"><span class="material-symbols-outlined">person</span><span class="text-[10px] font-semibold">حسابي</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="toast-wrap !bottom-28" id="toasts"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script>
+  const UI = AhramUI, D = UI.data;
+
+  // stories
+  document.getElementById('stories').innerHTML = [{ name: 'العروض', icon: 'local_fire_department', hot: 1 }, ...D.categories].map((c, i) => `
+    <a href="catalog.html#${c.key || 'offers'}" class="shrink-0 w-[70px] flex flex-col items-center gap-2 press" data-reveal="scale" style="--d:${i * 60}ms">
+      <span class="w-[66px] h-[66px] rounded-full p-[2.5px] ${c.hot ? 'story-ring' : 'bg-line'}">
+        <span class="w-full h-full rounded-full bg-white p-[3px] block"><span class="w-full h-full rounded-full ${c.hot ? 'bg-rose-50 text-rose-500' : 'bg-mist text-brand'} grid place-items-center"><span class="material-symbols-outlined ${c.hot ? 'icon-fill' : ''}">${c.icon}</span></span></span>
+      </span>
+      <span class="text-[11px] font-semibold text-center leading-tight line-clamp-1">${c.name.split(' ')[0]}</span>
+    </a>`).join('');
+
+  // carousel dots + autoplay
+  const slides = document.getElementById('slides'), dots = document.getElementById('dots'), n = slides.children.length;
+  dots.innerHTML = Array.from({ length: n }, (_, i) => `<button class="h-2 rounded-full transition-all duration-500 ${i ? 'w-2 bg-line' : 'w-6 bg-ink'}"></button>`).join('');
+  let idx = 0, auto;
+  const setDot = i => [...dots.children].forEach((d, k) => { d.className = `h-2 rounded-full transition-all duration-500 ${k === i ? 'w-6 bg-ink' : 'w-2 bg-line'}`; });
+  const goTo = i => { idx = (i + n) % n; slides.scrollBy({ left: slides.children[idx].getBoundingClientRect().left - slides.getBoundingClientRect().left - 20, behavior: 'smooth' }); setDot(idx); };
+  slides.addEventListener('scroll', () => { const w = slides.children[0].offsetWidth + 12; const i = Math.round(Math.abs(slides.scrollLeft) / w); if (i !== idx) { idx = i; setDot(i); } }, { passive: true });
+  [...dots.children].forEach((d, i) => d.onclick = () => goTo(i));
+  const play = () => { clearInterval(auto); auto = setInterval(() => goTo(idx + 1), 4500); };
+  slides.addEventListener('pointerdown', () => clearInterval(auto)); slides.addEventListener('pointerup', play); play();
+
+  // chips + grid
+  const chipData = [['all', 'الكل'], ['audio', 'المايكات'], ['lens', 'العدسات'], ['support', 'الترايبود']];
+  const chips = document.getElementById('chips');
+  chips.innerHTML = chipData.map(([k, t], i) => `<button data-k="${k}" class="shrink-0 h-10 px-5 rounded-full text-[13px] font-bold transition press ${i ? 'bg-mist text-ink' : 'bg-ink text-white'}">${t}</button>`).join('');
+  const mGrid = document.getElementById('mGrid');
+  function mCard(p, i, enter) {
+    return `<article class="${enter ? 'enter' : ''} bg-white rounded-3xl border border-line p-2.5 flex flex-col" ${enter ? '' : 'data-reveal'} style="--d:${(i % 2) * 90}ms">
+      <a href="product.html" class="relative block aspect-square rounded-2xl bg-mist overflow-hidden">
+        <img src="${p.img}" class="w-full h-full ${p.fit === 'contain' ? 'object-contain bg-white' : 'object-cover'}" loading="lazy" alt=""/>
+        <button data-fav class="absolute top-2 end-2 w-8 h-8 rounded-full bg-white/90 backdrop-blur grid place-items-center press"><span class="material-symbols-outlined text-[17px]">favorite</span></button>
+        ${p.badge ? `<span class="absolute top-2 start-2 text-[10px] font-bold bg-ink text-white rounded-full px-2 py-0.5">${p.badge}</span>` : ''}
+      </a>
+      <div class="px-1 pt-3 flex-1 flex flex-col">
+        <span class="font-latin text-[10px] font-bold tracking-widest text-brand uppercase">${p.brand}</span>
+        <h4 class="text-[13px] font-bold line-clamp-1 mt-0.5">${p.short}</h4>
+        <div class="mt-auto pt-3 flex items-center justify-between">
+          ${p.price == null
+            ? `<span class="text-[12px] font-bold">السعر عند الطلب</span>
+          <a href="${D.wa}" target="_blank" class="w-9 h-9 rounded-xl bg-wa text-white grid place-items-center press" aria-label="اسأل عن السعر"><span class="material-symbols-outlined icon-fill text-[18px]">chat</span></a>`
+            : `<span class="num font-extrabold">${UI.fmt(p.price)} <span class="text-xs">₪</span></span>
+          <button data-add="${p.id}" class="w-9 h-9 rounded-xl bg-ink text-white grid place-items-center press"><span class="material-symbols-outlined text-[19px]">add</span></button>`}
+        </div>
+      </div>
+    </article>`;
+  }
+  function renderM(k, first) {
+    const list = k === 'all' ? D.products.slice(0, 8) : D.products.filter(p => p.cat === k);
+    mGrid.innerHTML = list.map((p, i) => mCard(p, i, !first)).join('');
+    if (first) UI.observeReveal(mGrid);
+  }
+  chips.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    chips.querySelectorAll('button').forEach(x => { const on = x === b; x.classList.toggle('bg-ink', on); x.classList.toggle('text-white', on); x.classList.toggle('bg-mist', !on); x.classList.toggle('text-ink', !on); });
+    renderM(b.dataset.k);
+  });
+  renderM('all', true);
+
+  // bottom nav indicator
+  const nav = document.getElementById('nav'), navInd = document.getElementById('navInd');
+  const moveNav = b => { navInd.style.left = (b.offsetLeft + 4) + 'px'; navInd.style.width = (b.offsetWidth - 8) + 'px'; };
+  addEventListener('load', () => moveNav(nav.querySelector('button.text-white')));
+  nav.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    nav.querySelectorAll('button').forEach(x => { const on = x === b; x.classList.toggle('text-white', on); x.classList.toggle('text-white/50', !on); x.querySelector('.material-symbols-outlined').classList.toggle('icon-fill', on); });
+    moveNav(b); const ic = b.querySelector('.material-symbols-outlined'); ic.classList.remove('bump'); void ic.offsetWidth; ic.classList.add('bump');
+  }));
+  requestAnimationFrame(() => moveNav(nav.querySelector('button')));
+  addEventListener('resize', () => moveNav(nav.querySelector('button.text-white')));
+
+  // header shadow on scroll
+  addEventListener('scroll', () => document.getElementById('mHeader').classList.toggle('shadow-soft', scrollY > 8), { passive: true });
+
+  UI.init({ chrome: false });
+</script>
+</body>
+</html>
