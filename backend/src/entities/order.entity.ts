@@ -57,6 +57,18 @@ export class Order {
   @Column({ type: 'varchar', length: 32, default: 'pending' })
   status: OrderStatus;
 
+  @Column({ type: 'varchar', length: 32, default: 'delivery' })
+  deliveryMethod: string;
+
+  @Column({ type: 'varchar', length: 120, nullable: true })
+  deliveryZone: string | null;
+
+  @Column({ type: 'int', default: 0 })
+  deliveryFee: number;
+
+  @Column({ type: 'int', default: 0 })
+  subtotal: number;
+
   @Column({ type: 'int', default: 0 })
   total: number;
 

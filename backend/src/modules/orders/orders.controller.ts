@@ -75,6 +75,19 @@ class CreateOrderDto {
 
   @IsOptional()
   @IsString()
+  deliveryMethod?: string;
+
+  @IsOptional()
+  @IsString()
+  deliveryZone?: string;
+
+  @IsOptional()
+  @IsNumber()
+  @Min(0)
+  deliveryFee?: number;
+
+  @IsOptional()
+  @IsString()
   channel?: string;
 
   @IsOptional()
@@ -141,7 +154,11 @@ export class OrdersController {
       throw new BadRequestException('Cannot create an order with no items');
     }
 
-    const total = resolvedItems.reduce((sum, i) => sum + i.unitPrice * i.qty, 0);
+    const subtotal = resolvedItems.reduce((sum, i) => sum + i.unitPrice * i.qty, 0);
+    const deliveryMethod = dto.deliveryMethod === 'pickup' ? 'pickup' : 'delivery';
+    const deliveryFee =
+      deliveryMethod === 'pickup' ? 0 : Math.max(0, Math.round(Number(dto.deliveryFee) || 0));
+    const total = subtotal + deliveryFee;
     const orderNumber = `AH-${Date.now().toString(36).toUpperCase()}`;
 
     const computedCity =
@@ -165,6 +182,10 @@ export class OrdersController {
       locationLng: dto.locationLng ?? null,
       locationUrl: computedLocationUrl,
       notes: dto.notes || null,
+      deliveryMethod,
+      deliveryZone: dto.deliveryZone || (deliveryMethod === 'pickup' ? 'استلام من المعرض' : null),
+      deliveryFee,
+      subtotal,
       channel: dto.channel || 'website',
       status: 'pending',
       total,

@@ -104,6 +104,24 @@ export interface DeliveryInfoItem {
   desc: string;
 }
 
+export interface DeliveryZoneConfig {
+  id: string;
+  name: string;
+  fee: number;
+  estimatedTime: string;
+  enabled: boolean;
+  areas: string[];
+}
+
+export interface DeliverySettingsConfig {
+  enabled: boolean;
+  freeShippingThreshold: number;
+  pickupEnabled: boolean;
+  pickupLabel: string;
+  note: string;
+  zones: DeliveryZoneConfig[];
+}
+
 export interface FooterCategoryLink {
   label: string;
   categoryKey: string;
@@ -174,6 +192,9 @@ export class StoreConfig {
 
   @Column({ type: 'jsonb', default: () => "'[]'" })
   deliveryInfo: DeliveryInfoItem[];
+
+  @Column({ type: 'jsonb', default: () => "'{}'" })
+  deliverySettings: DeliverySettingsConfig;
 
   @Column({ type: 'text', default: '' })
   defaultShippingText: string;
