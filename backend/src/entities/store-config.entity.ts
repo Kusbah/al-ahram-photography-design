@@ -20,6 +20,46 @@ export interface HeroStatConfig {
   label: string;
 }
 
+export interface HeroSlideConfig {
+  id: string;
+  badgeTag: string;
+  badgeText: string;
+  badgeLink: string;
+  headlineStart: string;
+  headlineAccent: string;
+  headlinePrefix: string;
+  headlineProduct: string;
+  subtitle: string;
+  primaryCtaText: string;
+  primaryCtaLink: string;
+  secondaryCtaText: string;
+  cameraImage: string;
+  cameraAltImage?: string;
+  cameraSpecLine: string;
+  cameraTitle: string;
+  priceLabel: string;
+  priceValue: number;
+  giftImage: string;
+  giftLabel: string;
+  giftTitle: string;
+  fpsLabel: string;
+  fpsValue: number;
+  fpsUnit: string;
+  bgColor?: string;
+  glowColor1?: string;
+  glowColor2?: string;
+  cardPositions?: {
+    price?: { x: number; y: number };
+    gift?: { x: number; y: number };
+    fps?: { x: number; y: number };
+  };
+  visibleCards?: {
+    price?: boolean;
+    gift?: boolean;
+    fps?: boolean;
+  };
+}
+
 export interface HeroConfig {
   badgeTag: string;
   badgeText: string;
@@ -61,6 +101,9 @@ export interface HeroConfig {
     gift?: boolean;
     fps?: boolean;
   };
+  slides?: HeroSlideConfig[];
+  autoPlay?: boolean;
+  autoPlayInterval?: number;
 }
 
 export interface SpotlightConfig {
