@@ -13,7 +13,7 @@ import {
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
 import { InjectRepository } from '@nestjs/typeorm';
-import { IsArray, IsIn, IsInt, IsOptional, IsString, Min, ValidateNested } from 'class-validator';
+import { IsArray, IsIn, IsInt, IsNumber, IsOptional, IsString, Min, ValidateNested } from 'class-validator';
 import { Type } from 'class-transformer';
 import { Repository } from 'typeorm';
 import { CartItem, Order, OrderItem, OrderStatus, Product } from '../../entities';
@@ -44,6 +44,30 @@ class CreateOrderDto {
   @IsOptional()
   @IsString()
   city?: string;
+
+  @IsOptional()
+  @IsString()
+  area?: string;
+
+  @IsOptional()
+  @IsString()
+  subArea?: string;
+
+  @IsOptional()
+  @IsString()
+  address?: string;
+
+  @IsOptional()
+  @IsNumber()
+  locationLat?: number;
+
+  @IsOptional()
+  @IsNumber()
+  locationLng?: number;
+
+  @IsOptional()
+  @IsString()
+  locationUrl?: string;
 
   @IsOptional()
   @IsString()
@@ -120,14 +144,28 @@ export class OrdersController {
     const total = resolvedItems.reduce((sum, i) => sum + i.unitPrice * i.qty, 0);
     const orderNumber = `AH-${Date.now().toString(36).toUpperCase()}`;
 
+    const computedCity =
+      dto.city || [dto.area, dto.subArea].filter(Boolean).join(' - ') || null;
+    const computedLocationUrl =
+      dto.locationUrl ||
+      (dto.locationLat != null && dto.locationLng != null
+        ? `https://www.google.com/maps?q=${dto.locationLat},${dto.locationLng}`
+        : null);
+
     const order = this.orderRepo.create({
       orderNumber,
       sessionId: sessionId || null,
       customerName: dto.customerName || null,
       customerPhone: dto.customerPhone || null,
-      city: dto.city || null,
+      city: computedCity,
+      area: dto.area || null,
+      subArea: dto.subArea || null,
+      address: dto.address || null,
+      locationLat: dto.locationLat ?? null,
+      locationLng: dto.locationLng ?? null,
+      locationUrl: computedLocationUrl,
       notes: dto.notes || null,
-      channel: dto.channel || 'whatsapp',
+      channel: dto.channel || 'website',
       status: 'pending',
       total,
       items: resolvedItems.map((i) => this.orderItemRepo.create(i)),

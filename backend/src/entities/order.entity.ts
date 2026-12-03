@@ -30,6 +30,24 @@ export class Order {
   @Column({ type: 'varchar', length: 200, nullable: true })
   city: string | null;
 
+  @Column({ type: 'varchar', length: 120, nullable: true })
+  area: string | null;
+
+  @Column({ type: 'varchar', length: 120, nullable: true })
+  subArea: string | null;
+
+  @Column({ type: 'text', nullable: true })
+  address: string | null;
+
+  @Column({ type: 'double precision', nullable: true })
+  locationLat: number | null;
+
+  @Column({ type: 'double precision', nullable: true })
+  locationLng: number | null;
+
+  @Column({ type: 'text', nullable: true })
+  locationUrl: string | null;
+
   @Column({ type: 'text', nullable: true })
   notes: string | null;
 
