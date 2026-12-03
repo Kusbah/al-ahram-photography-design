@@ -104,6 +104,15 @@ export interface DeliveryInfoItem {
   desc: string;
 }
 
+export interface DeliveryAreaConfig {
+  id: string;
+  name: string;
+  lat: number;
+  lng: number;
+  subAreas: string[];
+  enabled: boolean;
+}
+
 export interface DeliveryZoneConfig {
   id: string;
   name: string;
@@ -119,6 +128,7 @@ export interface DeliverySettingsConfig {
   pickupEnabled: boolean;
   pickupLabel: string;
   note: string;
+  areas?: DeliveryAreaConfig[];
   zones: DeliveryZoneConfig[];
 }
 
