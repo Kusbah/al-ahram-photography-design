@@ -20,8 +20,8 @@ export class AuthController {
   constructor(private readonly authService: AuthService) {}
 
   @Post('login')
-  login(@Body() dto: LoginDto) {
-    return this.authService.login(dto.email, dto.password);
+  login(@Body() dto: LoginDto, @Request() req: { ip?: string }) {
+    return this.authService.login(dto.email, dto.password, req.ip || 'unknown');
   }
 
   @ApiBearerAuth()

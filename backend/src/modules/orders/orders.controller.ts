@@ -102,6 +102,83 @@ class UpdateOrderStatusDto {
   status: OrderStatus;
 }
 
+class AdminCreateOrderItemDto {
+  @IsString()
+  productId: string;
+
+  @IsOptional()
+  @IsString()
+  productName?: string;
+
+  @IsOptional()
+  @IsString()
+  variant?: string;
+
+  @IsInt()
+  @Min(1)
+  qty: number;
+
+  @IsOptional()
+  @IsNumber()
+  @Min(0)
+  unitPrice?: number;
+}
+
+class AdminCreateOrderDto {
+  @IsString()
+  customerName: string;
+
+  @IsOptional()
+  @IsString()
+  customerPhone?: string;
+
+  @IsOptional()
+  @IsString()
+  city?: string;
+
+  @IsOptional()
+  @IsString()
+  area?: string;
+
+  @IsOptional()
+  @IsString()
+  subArea?: string;
+
+  @IsOptional()
+  @IsString()
+  address?: string;
+
+  @IsOptional()
+  @IsString()
+  notes?: string;
+
+  @IsOptional()
+  @IsString()
+  deliveryMethod?: string;
+
+  @IsOptional()
+  @IsString()
+  deliveryZone?: string;
+
+  @IsOptional()
+  @IsNumber()
+  @Min(0)
+  deliveryFee?: number;
+
+  @IsOptional()
+  @IsString()
+  channel?: string;
+
+  @IsOptional()
+  @IsIn(['pending', 'confirmed', 'shipped', 'delivered', 'cancelled'])
+  status?: OrderStatus;
+
+  @IsArray()
+  @ValidateNested({ each: true })
+  @Type(() => AdminCreateOrderItemDto)
+  items: AdminCreateOrderItemDto[];
+}
+
 @ApiTags('Orders')
 @Controller('orders')
 export class OrdersController {
@@ -188,6 +265,84 @@ export class OrdersController {
       subtotal,
       channel: dto.channel || 'website',
       status: 'pending',
+      total,
+      items: resolvedItems.map((i) => this.orderItemRepo.create(i)),
+    });
+
+    const saved = await this.orderRepo.save(order);
+    return {
+      id: saved.id,
+      orderNumber: saved.orderNumber,
+      status: saved.status,
+      subtotal: saved.subtotal,
+      deliveryFee: saved.deliveryFee,
+      total: saved.total,
+      deliveryMethod: saved.deliveryMethod,
+      deliveryZone: saved.deliveryZone,
+      createdAt: saved.createdAt,
+    };
+  }
+
+  @ApiBearerAuth()
+  @UseGuards(JwtAuthGuard)
+  @Post('admin')
+  async createByAdmin(@Body() dto: AdminCreateOrderDto) {
+    if (!dto.items || dto.items.length === 0) {
+      throw new BadRequestException('Cannot create an order with no items');
+    }
+
+    const resolvedItems: Array<{
+      productId: string;
+      productName: string;
+      variant: string | null;
+      qty: number;
+      unitPrice: number;
+    }> = [];
+
+    for (const reqItem of dto.items) {
+      const product = await this.productRepo.findOneBy({ id: reqItem.productId });
+      let unitPrice = reqItem.unitPrice ?? product?.price ?? 0;
+      if (reqItem.unitPrice === undefined && reqItem.variant && product?.variants?.length) {
+        const matched = product.variants.find((v) => v.label === reqItem.variant);
+        if (matched) unitPrice = matched.price;
+      }
+      resolvedItems.push({
+        productId: product ? product.id : reqItem.productId,
+        productName: reqItem.productName || product?.short || reqItem.productId,
+        variant: reqItem.variant || null,
+        qty: reqItem.qty,
+        unitPrice: Math.max(0, Number(unitPrice) || 0),
+      });
+    }
+
+    const subtotal = resolvedItems.reduce((sum, i) => sum + i.unitPrice * i.qty, 0);
+    const deliveryMethod = dto.deliveryMethod === 'pickup' ? 'pickup' : 'delivery';
+    const deliveryFee =
+      deliveryMethod === 'pickup' ? 0 : Math.max(0, Math.round(Number(dto.deliveryFee) || 0));
+    const total = subtotal + deliveryFee;
+    const orderNumber = `AH-${Date.now().toString(36).toUpperCase()}`;
+    const computedCity =
+      dto.city || [dto.area, dto.subArea].filter(Boolean).join(' - ') || null;
+
+    const order = this.orderRepo.create({
+      orderNumber,
+      sessionId: null,
+      customerName: dto.customerName.trim(),
+      customerPhone: dto.customerPhone?.trim() || null,
+      city: computedCity,
+      area: dto.area || null,
+      subArea: dto.subArea || null,
+      address: dto.address?.trim() || null,
+      locationLat: null,
+      locationLng: null,
+      locationUrl: null,
+      notes: dto.notes?.trim() || null,
+      deliveryMethod,
+      deliveryZone: dto.deliveryZone || (deliveryMethod === 'pickup' ? 'استلام من المعرض' : null),
+      deliveryFee,
+      subtotal,
+      channel: dto.channel || 'whatsapp',
+      status: dto.status || 'confirmed',
       total,
       items: resolvedItems.map((i) => this.orderItemRepo.create(i)),
     });
