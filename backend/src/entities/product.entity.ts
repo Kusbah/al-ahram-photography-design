@@ -14,18 +14,23 @@ export type ProductCat = 'camera' | 'lens' | 'audio' | 'lighting' | 'support';
 
 export interface ProductVariant {
   label: string;
+  labelEn?: string;
   price: number;
 }
 
 export interface ProductHighlight {
   icon: string;
   title: string;
+  titleEn?: string;
   desc: string;
+  descEn?: string;
 }
 
 export interface ProductSpec {
   label: string;
+  labelEn?: string;
   value: string;
+  valueEn?: string;
   isLatin?: boolean;
   isNum?: boolean;
 }
@@ -33,6 +38,7 @@ export interface ProductSpec {
 export interface ProductBoxItem {
   icon: string;
   label: string;
+  labelEn?: string;
 }
 
 @Entity('products')
@@ -46,8 +52,14 @@ export class Product {
   @Column()
   name: string;
 
+  @Column({ type: 'varchar', nullable: true })
+  nameEn: string | null;
+
   @Column()
   short: string;
+
+  @Column({ type: 'varchar', nullable: true })
+  shortEn: string | null;
 
   @Column({ type: 'int', nullable: true })
   price: number | null;
@@ -61,6 +73,9 @@ export class Product {
   @Column({ type: 'varchar', length: 64, nullable: true })
   badge: string | null;
 
+  @Column({ type: 'varchar', length: 64, nullable: true })
+  badgeEn: string | null;
+
   @Column({ type: 'varchar', length: 16, nullable: true })
   badgeTone: BadgeTone | null;
 
@@ -72,6 +87,9 @@ export class Product {
 
   @Column({ type: 'jsonb', default: () => "'[]'" })
   tags: string[];
+
+  @Column({ type: 'jsonb', default: () => "'[]'" })
+  tagsEn: string[];
 
   @Column({ type: 'jsonb', default: () => "'[]'" })
   subCategories: string[];
@@ -113,7 +131,13 @@ export class Product {
   shippingText: string | null;
 
   @Column({ type: 'text', nullable: true })
+  shippingTextEn: string | null;
+
+  @Column({ type: 'text', nullable: true })
   warrantyText: string | null;
+
+  @Column({ type: 'text', nullable: true })
+  warrantyTextEn: string | null;
 
   @ManyToMany(() => Category, (category) => category.products, { cascade: false })
   @JoinTable({

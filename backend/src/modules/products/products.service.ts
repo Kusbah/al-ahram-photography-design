@@ -98,7 +98,7 @@ export class ProductsService {
     if (query.search && query.search.trim()) {
       const s = `%${query.search.trim().toLowerCase()}%`;
       qb.andWhere(
-        '(LOWER(p.name) LIKE :s OR LOWER(p.short) LIKE :s OR LOWER(p.brand) LIKE :s OR LOWER(CAST(p.tags AS TEXT)) LIKE :s)',
+        `(LOWER(p.name) LIKE :s OR LOWER(COALESCE(p."nameEn", '')) LIKE :s OR LOWER(p.short) LIKE :s OR LOWER(COALESCE(p."shortEn", '')) LIKE :s OR LOWER(p.brand) LIKE :s OR LOWER(CAST(p.tags AS TEXT)) LIKE :s OR LOWER(CAST(p."tagsEn" AS TEXT)) LIKE :s)`,
         { s },
       );
     }

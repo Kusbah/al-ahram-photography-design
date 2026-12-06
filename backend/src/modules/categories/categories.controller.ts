@@ -15,7 +15,15 @@ class UpsertCategoryDto {
 
   @IsOptional()
   @IsString()
+  nameEn?: string | null;
+
+  @IsOptional()
+  @IsString()
   sub?: string;
+
+  @IsOptional()
+  @IsString()
+  subEn?: string | null;
 
   @IsOptional()
   @IsString()
@@ -36,19 +44,39 @@ class UpsertCategoryDto {
   @IsString()
   crumb: string;
 
+  @IsOptional()
+  @IsString()
+  crumbEn?: string | null;
+
   @IsString()
   titlePrefix: string;
+
+  @IsOptional()
+  @IsString()
+  titlePrefixEn?: string | null;
 
   @IsString()
   titleAccent: string;
 
   @IsOptional()
   @IsString()
+  titleAccentEn?: string | null;
+
+  @IsOptional()
+  @IsString()
   desc?: string;
+
+  @IsOptional()
+  @IsString()
+  descEn?: string | null;
 
   @IsOptional()
   @IsArray()
   chips?: string[];
+
+  @IsOptional()
+  @IsArray()
+  chipsEn?: string[];
 
   @IsOptional()
   @IsArray()

@@ -14,7 +14,7 @@ import { extname, join } from 'path';
 import { JwtAuthGuard } from '../auth/jwt-auth.guard';
 
 const UPLOADS_DIR = join(process.cwd(), 'uploads');
-const ALLOWED_MIME = /^image\/(jpeg|jpg|png|webp|gif|avif|svg\+xml)$/i;
+const ALLOWED_MIME = /^image\/(jpeg|jpg|png|webp|gif|avif)$/i;
 
 interface UploadedImageFile {
   filename: string;

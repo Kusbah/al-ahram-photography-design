@@ -15,10 +15,16 @@ import { JwtStrategy } from './jwt.strategy';
     JwtModule.registerAsync({
       imports: [ConfigModule],
       inject: [ConfigService],
-      useFactory: (config: ConfigService) => ({
-        secret: config.get<string>('JWT_SECRET', 'al_ahram_local_jwt_secret_change_in_prod'),
-        signOptions: { expiresIn: '7d' },
-      }),
+      useFactory: (config: ConfigService) => {
+        const secret = config.get<string>('JWT_SECRET');
+        if (config.get<string>('NODE_ENV') === 'production' && (!secret || secret.length < 32)) {
+          throw new Error('JWT_SECRET must be set to at least 32 characters in production');
+        }
+        return {
+          secret: secret || 'al_ahram_local_jwt_secret_change_in_prod',
+          signOptions: { expiresIn: '24h' },
+        };
+      },
     }),
   ],
   controllers: [AuthController],

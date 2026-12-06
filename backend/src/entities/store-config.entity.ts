@@ -58,6 +58,11 @@ export interface HeroSlideConfig {
     gift?: boolean;
     fps?: boolean;
   };
+  cardScales?: {
+    price?: number;
+    gift?: number;
+    fps?: number;
+  };
 }
 
 export interface HeroConfig {
@@ -101,9 +106,15 @@ export interface HeroConfig {
     gift?: boolean;
     fps?: boolean;
   };
+  cardScales?: {
+    price?: number;
+    gift?: number;
+    fps?: number;
+  };
   slides?: HeroSlideConfig[];
   autoPlay?: boolean;
   autoPlayInterval?: number;
+  heroSize?: number;
 }
 
 export interface SpotlightConfig {
@@ -194,8 +205,14 @@ export class StoreConfig {
   @Column({ default: 'الأهرام لمستلزمات التصوير والموبايل' })
   fullName: string;
 
+  @Column({ type: 'varchar', nullable: true })
+  fullNameEn: string | null;
+
   @Column({ type: 'text' })
   description: string;
+
+  @Column({ type: 'text', nullable: true })
+  descriptionEn: string | null;
 
   @Column({ default: '0568234539' })
   phone: string;
@@ -212,11 +229,20 @@ export class StoreConfig {
   @Column({ default: 'توصيل سريع لجميع مناطق الضفة الغربية والقدس خلال 24-48 ساعة' })
   announcementText: string;
 
+  @Column({ type: 'varchar', nullable: true })
+  announcementTextEn: string | null;
+
   @Column({ default: 'معرض الخليل — واد الهرية' })
   showroomShort: string;
 
+  @Column({ type: 'varchar', nullable: true })
+  showroomShortEn: string | null;
+
   @Column({ default: 'الخليل — واد الهرية — مصنع نيروخ — مقابل مسجد صحابة رسول الله' })
   address: string;
+
+  @Column({ type: 'varchar', nullable: true })
+  addressEn: string | null;
 
   @Column({ type: 'jsonb', default: () => "'[]'" })
   paymentMethods: string[];
@@ -252,8 +278,14 @@ export class StoreConfig {
   @Column({ type: 'text', default: '' })
   defaultShippingText: string;
 
+  @Column({ type: 'text', nullable: true })
+  defaultShippingTextEn: string | null;
+
   @Column({ type: 'text', default: '' })
   defaultWarrantyText: string;
+
+  @Column({ type: 'text', nullable: true })
+  defaultWarrantyTextEn: string | null;
 
   @Column({ type: 'jsonb', default: () => "'[]'" })
   footerCategories: FooterCategoryLink[];
@@ -263,6 +295,9 @@ export class StoreConfig {
 
   @Column({ default: '© 2026 Moon Media. جميع الحقوق محفوظة.' })
   copyrightText: string;
+
+  @Column({ type: 'varchar', nullable: true })
+  copyrightTextEn: string | null;
 
   @UpdateDateColumn()
   updatedAt: Date;
